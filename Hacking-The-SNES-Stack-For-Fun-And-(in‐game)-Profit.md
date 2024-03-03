@@ -169,16 +169,16 @@ If we can identify where the space in memory allocated to a process we are inter
 
 ## Capturing a Thought
 
-Albeit largely a topic for science fiction (or Neuralink) for humans, rewriting a computer's memory is a trivial task. If we can locate a value we are interested in within the computer's memory, we can simply put a new value in its place.
+Rewriting the value at an address in a computers memory is a trivial task if you know the address. First, you need to identify the process in memory:
 
 
-#### First, run Snes9x:
+#### Run Snes9x:
 
 ```bash
 snes9x-gtk
 ```
 
-#### Next, locate Snes9x's process identification number (PID).
+#### Locate Snes9x's process identification number (PID):
 
 To locate a running process on Linux we can use `ps`. We can pipe the results of `ps` to `grep` and immediately figure out the Snes9x process identification number (PID).
 
@@ -186,7 +186,7 @@ To locate a running process on Linux we can use `ps`. We can pipe the results of
 ps aux | grep snes
 ```
 
-##### An example output:
+#### An example output:
 
 ```bash
 red     	5703 25.8  0.5 1319752 205956 pts/1  SLl+ 17:06   0:00 snes9x-gtk
@@ -212,9 +212,9 @@ Differential analysis is a technique used in computer programming to compare the
 
 The difficulty of isolating the value in memory is proportional to the length of known values in bits. For example, finding the value 532,128 would be significantly easier than 1.
 
-A computer can convey the integer 1 in a single bit, whereas the number 532,128 requires 20 bits to represent.
+A computer can convey the integer value 1 in a single bit, whereas the number 532,128 requires 20 bits to represent.
 
-Finding the integers [5, 3, 2, 1, 2, 8] in order in a program's memory space is definitely possible, but the odds of finding a single integer, 1, within the program's memory is exponentially greater.
+Finding the integers [5, 3, 2, 1, 2, 8] in order in a program's memory space is definitely possible, but the odds of finding a single integer, 1, within the program's memory is exponentially greater. Consider that binary is comprised of 1's and 0's, and you are looking for matching patterns 1 bit at a time.  
 
 ---
 
@@ -225,11 +225,8 @@ Finding the integers [5, 3, 2, 1, 2, 8] in order in a program's memory space is 
 ---
 
 #### No more math:
-My point isn't that you need to manually calculate probabilities to perform differential analysis, because it absolutely doesn't.
+My point isn't that you need to manually calculate probabilities to perform differential analysis, because you don't need to. My intention is to illustrate the fact that a more complex number is an easier needle to find in a haystack. Its also worth pointing out that values stored in a games buffers are probably not random values, but it provides a framework for us to consider relative complexity.
 
-It's also worth pointing out that values stored in a games buffers are probably not random values.
-
-My intention is to illustrate the fact that a more complex number is an easier needle to find in a haystack.
 
 ---
 
