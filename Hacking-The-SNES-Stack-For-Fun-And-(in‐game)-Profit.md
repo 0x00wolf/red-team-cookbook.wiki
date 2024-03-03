@@ -135,7 +135,7 @@ Github repo: [scanmem](https://github.com/scanmem/scanmem)
 
 ## Thinking About Thoughts
 
-#### Human Memory, Natures 
+#### Memory, Natures Solid State Drive 
 
 When humans perform a physical process, we are by necessity thinking. We may employ memory, the experience of performing that process previously. But when humans perform an action it requires active thought, and cannot be accomplished by recollection alone. I.e. The memory of stepping on a brake pedal won't prevent you from rear ending someone stopped in front of you.
 
