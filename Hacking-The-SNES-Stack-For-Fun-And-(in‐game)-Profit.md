@@ -135,7 +135,7 @@ Github repo: [scanmem](https://github.com/scanmem/scanmem)
 
 ## Thinking About Thoughts
 
-#### Memory, Natures Solid State Drive 
+#### Memory, Natures Solid State Drive
 
 When humans perform a physical process, we are by necessity thinking. We may employ memory, the experience of performing that process previously. But when humans perform an action it requires active thought, and cannot be accomplished by recollection alone. I.e. The memory of stepping on a brake pedal won't prevent you from rear ending someone stopped in front of you.
 
@@ -160,6 +160,8 @@ On a technical level, a process is a unit of work that is being executed or mana
 Each process has its own space in the computer's memory, execution state, and system resources, which are allocated to processes by the operating system. Processes allow the computer to multitask, running multiple programs concurrently, managing the execution of each program.
 
 If we can identify where the space in memory allocated to a process we are interested in, we can search that space for values that are of interest to us. If we discover a value of interest, we can use it's address in to change the value to something arbitrary.
+
+I'm oversimplifying, but my intent is to provide just enough of a grasp on this topic for someone green to the topic. If you are interested, and want to learn from more knowledgeable folk than myself, check out the last section in the blog [Where do I learn?](#where-do-i-learn)
 
 ---
 
