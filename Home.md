@@ -5,7 +5,7 @@ Welcome to the red-team-cookbook wiki!
 
 ---
 
-### whami:
+### whoami:
 
 The Red Team Cookbook blog (RTCBb) represnts my own ongoing efforts to understand how malicious actors do bad things, and other hacky research projects.
 
