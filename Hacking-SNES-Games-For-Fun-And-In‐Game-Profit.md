@@ -79,7 +79,7 @@ The initial motivation for the Myrient project came from the authors shared feel
 
 ---
 
-### Now show your support for the Myriad project by downloading every SNES game you ever wanted!
+### Now show your support for the Myriad project by downloading all the SNES game you ever wanted!
 
 ---
 
