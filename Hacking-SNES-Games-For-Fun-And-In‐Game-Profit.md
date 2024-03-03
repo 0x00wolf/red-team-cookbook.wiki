@@ -1,6 +1,6 @@
-![Shadowrun for SNES hacked](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/hackgam.png)
+![Oprah says you get a SNES. Hacking SNES Games For Fun And In-Game Profit](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/SNESPRA2.png)
 
-<center><sup>Armitage wants your clothes, boots, and motorcycle. Don't worry, he can pay.</sup></center>
+<center><sup>Oprah says, you get a SNES.</sup></center>
 
 ---
 
@@ -189,6 +189,8 @@ Finding the integers [5, 3, 2, 1, 2, 8] in order in a program's memory space is 
 #### No more math:
 My point isn't that you need to manually calculate probabilities to perform differential analysis, because you don't need to. My intention is to illustrate the fact that a more complex number is an easier needle to find in a haystack. Its also worth pointing out that values stored in a games buffers are probably not random values, but it provides a framework for us to consider relative complexity.
 
+#### Shadowrun nuyen hack; an example of how larger values are easier to find:
+![Shadowrun for SNES hacked](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/hackgam.png)
 
 ---
 
