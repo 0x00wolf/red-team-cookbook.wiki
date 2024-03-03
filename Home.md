@@ -1,5 +1,4 @@
-Welcome to the red-team-cookbook wiki!
-# **Red-Team Cookbook**
+Welcome to the red-team-cookbook!
 ![alt text](https://github.com/0x00wolf/red-team-cookbook/blob/main/imgs/github.jpeg)
 #### **Learning to emulate the programmatic methods high-level adversaries employ to wage cyber-warfare.**
 
