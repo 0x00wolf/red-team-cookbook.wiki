@@ -76,13 +76,11 @@ The initial motivation for the Myrient project came from the authors shared feel
 
 **Note:** You do not need to unzip roms from Myrient, just open them with Snes9x.
 
-#### Now show your support for the Myriad project by downloading every SNES game you ever wanted!
-
-
 ---
 
+### Now show your support for the Myriad project by downloading every SNES game you ever wanted!
 
-### Links to some of the most popular SNES roms on Myrient:
+#### Links to some of the most popular SNES roms on Myrient:
 - [Shadownrun](https://myrient.erista.me/files/No-Intro/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Shadowrun%20%28USA%29.zip)
 - [Zelda - A Link to the Past](https://myrient.erista.me/files/No-Intro/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Legend%20of%20Zelda%2C%20The%20-%20A%20Link%20to%20the%20Past%20%28USA%29.zip)
 - [NBA Jam](https://myrient.erista.me/files/No-Intro/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/NBA%20Jam%20%28USA%29%20%28Rev%201%29.zip)
