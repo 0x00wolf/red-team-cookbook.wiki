@@ -149,19 +149,13 @@ The way Memory works for humans is equatable to what data written to a disk stor
 
 What I believe is tricky for people new to low-level computing concepts is that computers and humans use the same words for opposite meanings within this context. 
 
-Memory as it pertains to humans equates to data that has been written to disk for computers.
+Memory as it pertains to humans equates to data that has been written to disk for computers, but thoughts as they pertain to humans are called memory for computers. Computers store their thoughts within random access memory (memory). When computers read program data from a storage disk into memory, computers are converting memories into a collection of actionable thoughts - a process.
 
-But thoughts as they pertain to humans are called memory for computers.
+On a technical level, a process is a unit of work that is being executed or managed by an operating system. A process consists of the program's code and data, as well as any additional resources for the program to run successfully. Each process has its own space in the computer's memory, execution state, and system resources, which are allocated to processes by the operating system. Processes allow the computer to multitask, running multiple programs concurrently, managing the execution of each program.
 
-Computers store their thoughts within random access memory (memory). When computers read program data from a storage disk into memory, computers are converting memories into a collection of actionable thoughts - a process.
+If we can identify where the space in memory allocated to a process we are interested in, we can search that space for values that are of interest to us. If we discover a value of interest, we can use it's address in to change the value to something arbitrary. 
 
-On a technical level, a process is a unit of work that is being executed or managed by an operating system. A process consists of the program's code and data, as well as any additional resources for the program to run successfully.
-
-Each process has its own space in the computer's memory, execution state, and system resources, which are allocated to processes by the operating system. Processes allow the computer to multitask, running multiple programs concurrently, managing the execution of each program.
-
-If we can identify where the space in memory allocated to a process we are interested in, we can search that space for values that are of interest to us. If we discover a value of interest, we can use it's address in to change the value to something arbitrary.
-
-I'm oversimplifying, but my intent is to provide just enough of a grasp on this topic for someone green to the topic. If you are interested, and want to learn from more knowledgeable folk than myself, check out the last section in the blog [Where do I learn?](#where-do-i-learn)
+In general I am oversimplifying, but my intent is to provide enough of a grasp on this topic for someone green to understand how this hack works. If you are interested, and want to learn from more knowledgeable folk than myself, check out the last section in the blog: [Where do you learn?](#where-do-you-learn)
 
 ---
 
