@@ -6,7 +6,7 @@
 
 ## Introduction
 
-In this article, I'm going to show you how to hack SNES games for fun and in-game profit (rupees, nuyen, gold, etc). I will be using a laptop running Arch Linux to demonstrate, but you can apply the same concepts to hacking any single player game on any platform.
+In this post, I'm going to show you how to hack SNES games for fun and in-game profit (rupees, nuyen, gold, etc). I will be using a laptop running Arch Linux to demonstrate, but you can apply the same concepts to hacking any single player game on any platform.
 
 ---
 
@@ -28,9 +28,9 @@ In this article, I'm going to show you how to hack SNES games for fun and in-gam
 
 ## Prerequisites
 
-I am using Arch Linux, so the example commands in this article will be Arch Linux specific in some cases. It's the best Linux repo (IMO). You should be able to easily find versions of the same software in the package manager for the Linux distribution that you use. If you use Windows or OSX, I suggest that this is a wonderful time to switch to Linux!
+I am using Arch Linux, so the example commands in this post will be Arch Linux specific in some cases. It's the best Linux distribution in my opinion. You should be able to easily find versions of the same software in the package manager for the Linux distribution that you use. If you use Windows or OSX, I suggest that this is a wonderful time to switch to Linux!
 
-Jokes aside, you can install Snes9x on Windows & Mac, and the roms will work on any platform. So you can at least get every SNES game for free.
+Jokes aside, you can install Snes9x on Windows & Mac, and the roms will work on any platform. You can use a tool like Cheat Engine to apply the same principles on Windows. Although, I personally have no experience using it, but you can apply what you'll learn from this post.
 
 The only other prerequisite is that you are mildly comfortable working in Bash shell.
 
