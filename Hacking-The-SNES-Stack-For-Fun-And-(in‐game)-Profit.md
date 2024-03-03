@@ -40,6 +40,7 @@ Jokes aside, you can install Snes9x on Windows & Mac, and the roms will work on 
 
 ## Gearing up
 
+
 1) [To hack SNES games you need a SNES](#to-hack-snes-games-you-will-need-a-snes)
 2) [Now you need all of the best SNES games](#now-you-need-all-of-the-best-snes-games)
 3) [My favorite video games in 1997](#links-to-some-of-the-most-popular-snes-roms-on-myrient)
