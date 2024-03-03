@@ -135,21 +135,23 @@ Github repo: [scanmem](https://github.com/scanmem/scanmem)
 
 ## Thinking About Thoughts
 
-#### Human Memory, Natures SSD
+#### Human Memory, Natures 
 
-When a human performs a process, they are by necessity thinking. We may employ experience, which is the memory of performing that process previously. However, performing an action requires active thought, and cannot be accomplished through recollection alone.
+When humans perform a physical process, we are by necessity thinking. We may employ memory, the experience of performing that process previously. But performing an action requires active thought, and cannot be accomplished with memory alone. I.e. The memory of stepping on a brake pedal won't prevent you from rear ending someone stopped in front of you.
 
-Computers operate in the same manner. Data stored on the hard disk cannot be used to perform a dynamic action. You cannot execute data stored on disk, in the same manner in which we cannot drive a car by only employing a memory of driving a car in the past. We need to physically operate the vehicle, which requires our minds to think about what we are doing actively. I.e. Remember stepping on a brake pedal won't prevent you from rear ending someone stopped in front of you.
+Computers operate in the same manner. Data stored on the hard disk cannot be used to perform a dynamic action. You cannot execute data stored on disk, in the same manner in which we cannot drive a car with memory alone. We need to physically operate the vehicle, which requires our minds to employ to active thought. 
 
-Memory as it relates to humans is the data that has been written to a computer's hard disk or SSD. Data that has been written to disk can only be read or overwritten, remaining static otherwise.
+The way Memory works for humans is equatable to what data written to a disk storage is to a computer. Data that has been written to disk can only be read or overwritten by a computer, remaining static otherwise.
 
 ---
 
 #### Two roads diverged in a yellow wood
 
-Create two distinctions for yourself:
-1) Memory as it pertains to humans equates to data that has been written to disk for computers.
-2) Thoughts as they pertain to a human are called memory for a computer.
+What I believe is tricky for people new to low-level computing concepts is that computers and humans use the same words for opposite meanings within this context. 
+
+Memory as it pertains to humans equates to data that has been written to disk for computers.
+
+But thoughts as they pertain to a human are called memory for a computer.
 
 A computer stores its thoughts within random access memory (memory). When a computer reads data from a disk into memory, the computer is converting memories into a collection of actionable thoughts - a process.
 
