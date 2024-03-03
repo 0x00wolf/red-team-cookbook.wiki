@@ -156,7 +156,7 @@ On a technical level, a process is a unit of work that is being executed or mana
 
 If we can identify where the space in memory allocated to a process we are interested in, we can search that space for values that are of interest to us. If we discover a value of interest, we can use it's address in to change the value to something arbitrary. 
 
-In general I am oversimplifying, but my intent is to provide enough of a grasp on this topic for someone green to understand how this hack works. If you are interested, and want to learn from more knowledgeable folk than myself, check out the last section in the blog: [Where do you learn?](#where-do-you-learn)
+In general I am oversimplifying, but my intent is to provide enough of a grasp on this topic for someone green to understand how this hack works. I am still an amateur in the field of reverse engineering. If you are interested, and want to learn how reverse-engineering from more knowledgeable folk than myself, check out the last section in the blog: [Where do you learn?](#where-do-you-learn). 
 
 ---
 
