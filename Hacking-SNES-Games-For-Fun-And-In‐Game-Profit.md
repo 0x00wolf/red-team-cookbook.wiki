@@ -28,7 +28,7 @@ In this post, I'm going to show you how to hack SNES games for fun and in-game p
 
 ## Prerequisites
 
-The example commands in this post will be Arch Linux specific in some cases, but you can likely just swap in the `apt` package manage for `pacman`. Arch is the best Linux distribution in my opinion, and I highly suggest you go through the process of installing it, because you end up with a gem and a much greater understanding of Linux. 
+The example commands in this post will be Arch Linux specific in some cases, but you can likely just swap in the `apt` package manage for `pacman`. Arch is the best Linux distribution in my opinion, and I highly suggest you go through the process of installing it. You end up with a gem of an operating system and a much greater understanding of Linux. 
 
 If you are using Windows or OSX, I suggest that this is a wonderful time to switch to Linux!
 
