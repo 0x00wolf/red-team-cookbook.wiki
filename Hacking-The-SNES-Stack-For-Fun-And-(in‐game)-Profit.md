@@ -1,5 +1,3 @@
-# Hacking The SNES Stack For Fun And (in-game) Profit
-
 ![Shadowrun for SNES hacked](./imgs/hackgam.png)
 
 <center><sup>Armitage wants your clothes, boots, and motorcyle. Don't worry, he can pay.</sup></center>
