@@ -1,6 +1,6 @@
 # Welcome to the Red Team Cookbook!
 ![alt text](https://github.com/0x00wolf/red-team-cookbook/blob/main/imgs/github.jpeg)
-<h3>**Learning to emulate the programmatic methods high-level adversaries employ to wage cyber-warfare.**</h3>
+<h3>Learning to emulate the programmatic methods high-level adversaries employ to wage cyber-warfare.</h3>
 
 ---
 
