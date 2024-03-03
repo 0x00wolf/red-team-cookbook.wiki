@@ -164,6 +164,36 @@ In general I am oversimplifying, but my intent is to provide enough of a grasp o
 
 ---
 
+## Differential Analysis as it Applies to Hacking Games
+
+Differential analysis is a technique used in computer programming to compare the differences between memory snapshots taken at different points in time. This technique is commonly employed in debugging and forensic analysis to locate specific values stored in memory that are associated with a particular PID.
+
+---
+
+#### In the case of video game hacking, we can use differential analysis to isolate values that we want to change.
+
+The difficulty of isolating the value in memory is proportional to the length of known values in bits. For example, finding the value 532,128 would be significantly easier than 1.
+
+A computer can convey the integer value 1 in a single bit, whereas the number 532,128 requires 20 bits to represent.
+
+Finding the integers [5, 3, 2, 1, 2, 8] in order in a program's memory space is definitely possible, but the odds of finding a single integer, 1, within the program's memory is exponentially greater. Consider that binary is comprised of 1's and 0's, and you are looking for matching patterns 1 bit at a time.  
+
+---
+
+#### From the standpoint of probability:
+- The chance of 1 being the value of a random integer (0-9) is 1 / 10.
+- The chance of 542128 appearing in order in a series of 6 random integers is 1 / 10<sup>6</sup> or 1 / 1,000,000.
+
+---
+
+#### No more math:
+My point isn't that you need to manually calculate probabilities to perform differential analysis, because you don't need to. My intention is to illustrate the fact that a more complex number is an easier needle to find in a haystack. Its also worth pointing out that values stored in a games buffers are probably not random values, but it provides a framework for us to consider relative complexity.
+
+
+---
+
+
+
 ## Capturing a Thought
 
 Rewriting the value at an address in a computers memory is a trivial task if you know the address. First, you need to identify the process in memory:
@@ -196,35 +226,6 @@ red     	5730  0.0  0.0   9088  2432 pts/0	S+   17:06   0:00 grep --color=auto s
 
 **With the PID for snes9x-gtk in-hand, 5703, we are ready to start hunting for values we want to change.**
 
-
----
-
-## Differential Analysis as it Applies to Hacking Games
-
-Differential analysis is a technique used in computer programming to compare the differences between memory snapshots taken at different points in time. This technique is commonly employed in debugging and forensic analysis to locate specific values stored in memory that are associated with a particular PID.
-
----
-
-#### In the case of video game hacking, we can use differential analysis to isolate values that we want to change.
-
-The difficulty of isolating the value in memory is proportional to the length of known values in bits. For example, finding the value 532,128 would be significantly easier than 1.
-
-A computer can convey the integer value 1 in a single bit, whereas the number 532,128 requires 20 bits to represent.
-
-Finding the integers [5, 3, 2, 1, 2, 8] in order in a program's memory space is definitely possible, but the odds of finding a single integer, 1, within the program's memory is exponentially greater. Consider that binary is comprised of 1's and 0's, and you are looking for matching patterns 1 bit at a time.  
-
----
-
-#### From the standpoint of probability:
-- The chance of 1 being the value of a random integer (0-9) is 1 / 10.
-- The chance of 542128 appearing in order in a series of 6 random integers is 1 / 10<sup>6</sup> or 1 / 1,000,000.
-
----
-
-#### No more math:
-My point isn't that you need to manually calculate probabilities to perform differential analysis, because you don't need to. My intention is to illustrate the fact that a more complex number is an easier needle to find in a haystack. Its also worth pointing out that values stored in a games buffers are probably not random values, but it provides a framework for us to consider relative complexity.
-
-
 ---
 
 #### Time to hack games and chew bubble gum...
@@ -245,7 +246,7 @@ My point isn't that you need to manually calculate probabilities to perform diff
 
 ## Sharing Hacks
 
-Although the address in memory won't be valuable to other hackers, if you have successfully identified a method that can accurately obtain a hard to locate address, please share it with me!
+If you have successfully identified a method that can accurately obtain a hard to locate address, please share it with me!
 
 Mark down the steps you took, and it should be trivial to repeat the process.
 
