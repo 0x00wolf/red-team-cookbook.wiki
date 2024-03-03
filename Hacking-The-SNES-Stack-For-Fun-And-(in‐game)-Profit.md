@@ -1,4 +1,4 @@
-![Shadowrun for SNES hacked](https://github.com/0x00wolf/red-team-cookbook/tree/main/imgs/hackgam.png)
+![Shadowrun for SNES hacked](https://github.com/0x00wolf/red-team-cookbook/tree/blob/main/imgs/hackgam.png)
 
 <center><sup>Armitage wants your clothes, boots, and motorcyle. Don't worry, he can pay.</sup></center>
 
