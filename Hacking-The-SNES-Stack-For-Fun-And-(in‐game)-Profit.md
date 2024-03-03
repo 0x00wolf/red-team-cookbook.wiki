@@ -1,4 +1,4 @@
-![Shadowrun for SNES hacked](./imgs/hackgam.png)
+![Shadowrun for SNES hacked](https://github.com/0x00wolf/red-team-cookbook/tree/main/imgs/hackgam.png)
 
 <center><sup>Armitage wants your clothes, boots, and motorcyle. Don't worry, he can pay.</sup></center>
 
@@ -222,7 +222,7 @@ Finding the integers [5, 3, 2, 1, 2, 8] in order in a program's memory space is 
 
 ---
 
-#### No more maths:
+#### No more math:
 My point isn't that you need to manually calculate probabilities to perform differential analysis, because it absolutely doesn't.
 
 It's also worth pointing out that values stored in a games buffers are probably not random values.
@@ -261,7 +261,7 @@ Mark down the steps you took, and it should be trivial to repeat the process.
 
 1) [Unlimited Rupees in Zelda](#unlimited-rupees-in-zelda)
 2) [Unlimited Bombs & Arrows in Zelda](#unlimited-bombs-and-arrows-in-zelda)
-3) [Super Fast Levelling in Chrono Trigger](#super-fast-levelling-in-chrono-trigger)
+3) [Super Fast Leveling in Chrono Trigger](#super-fast-levelling-in-chrono-trigger)
 4) [Saving an Address](#saving-an-address)
 5) [Hacking non-numeric HP/MP Bars](#dealing-with-mana-and-life-point-bars)
 
@@ -302,11 +302,11 @@ For example, Link starts with 006 rupees, so I will provide scanmem with 006 as 
 - Congratulations, you have 999 rupees.
 
 #### Identify the value you want to change:
-![Unlimited Rupees in A Link to the Past 1](./imgs/zelrupee1.png)
+![Unlimited Rupees in A Link to the Past 1](https://github.com/0x00wolf/red-team-cookbook/tree/main/imgs/zelrupee1.png)
 #### Search for the identified value with scanmem, then manually update the value in game:
-![Unlimited Rupees in A Link to the Past 2](./imgs/zelrupee2.png)
+![Unlimited Rupees in A Link to the Past 2](https://github.com/0x00wolf/red-team-cookbook/tree/main/imgs/zelrupee2.png)
 #### After narrowing down your matches, test the effect of writing new values to the addresses you have isolated:
-![Unlimited Rupees in A Link to the Past 4](./imgs/rupee4.png)
+![Unlimited Rupees in A Link to the Past 4](https://github.com/0x00wolf/red-team-cookbook/tree/main/imgs/rupee4.png)
 #### 999 Rupees, but a bomb ain't one!
 
 ---
@@ -349,11 +349,11 @@ We will tell `scanmem` to look for a specific value. For further searches, we wi
 15) The same process works for arrows!
 
 #### Steps 8 through 14:
-![Hacking bombs in Zelda](./imgs/hackbombs.png)
+![Hacking bombs in Zelda](https://github.com/0x00wolf/red-team-cookbook/tree/main/imgs/hackbombs.png)
 
 ---
 
-## Super Fast Levelling in Chrono Trigger
+## Super Fast Leveling in Chrono Trigger
 I would immediately ask: "Why can’t you level immediately?"
 
 To explore the answer, see: [Why I Want to be a Reverse Engineer, and Maybe You Should Too](#why-i-want-to-be-a-reverse-engineer-and-maybe-you-should-too)
@@ -391,9 +391,9 @@ Chrono Trigger has an additional stat that dictates the amount of experience req
 This tells the game that the next time Chrono receives experience to trigger a level up.
 
 #### Searching for values matching 2691:
-![Chrono Trigger Level Hack 1](./imgs/ct2.png)
+![Chrono Trigger Level Hack 1](https://github.com/0x00wolf/red-team-cookbook/tree/main/imgs/ct2.png)
 #### Narrowing it down and finding the correct address:
-![Chrono Trigger Level Hack 2](./imgs/ct4.png)
+![Chrono Trigger Level Hack 2](https://github.com/0x00wolf/red-team-cookbook/tree/main/imgs/ct4.png)
 
 ---
 
@@ -434,11 +434,11 @@ Note you can cause a buffer overrun by inputting a value larger than the buffer 
 
 #### Before writing to the address:
 
-![Write hit points](./imgs/hackshadowrunwritebuff.png)
+![Write hit points](https://github.com/0x00wolf/red-team-cookbook/tree/main/imgs/hackshadowrunwritebuff.png)
 
 #### After writing to the address:
 
-![Write hit points 2](./imgs/hackshadowrunwritebuff2.png)
+![Write hit points 2](https://github.com/0x00wolf/red-team-cookbook/tree/main/imgs/hackshadowrunwritebuff2.png)
 
 
 ---
@@ -462,7 +462,7 @@ You can then use a spell that you know the mana cost of. You can search for buff
 ## Why I Want to be a Reverse Engineer and Maybe You Should Too
 
 ---
-#### Tricksy values:
+#### Tricky values:
 
 In most cases, the technique of searching for a specific value and changing it will have the desired effect, but sometimes the effects may be surprising even if we have changed the desired value in-game.
 
@@ -484,7 +484,7 @@ Both numbers change what is displayed on screen, but only one contains logic tha
 
 ---
 
-#### karma
+#### Karma
 
 I have personally struggled with editing Shadowrun's Karma value.
 
@@ -503,6 +503,8 @@ It's possible that the times I have discovered a single match, it's a random var
 To truly understand these nuances requires a deep dive into the software's underlying mechanics and structure. Walking through a program in memory and being able to reconstruct its operation is what reverse engineers and low-level computing experts do.
 
 Being able to reverse engineer malware or exploit critical vulnerabilities are some of the most elite skills a hacker can pursue. If script kiddies use other people's tools, and hackers make their own, the reverse engineer is the next step in the evolution.
+
+I'm still a rookie, but I won't be forever. Persistence in life, like a rootkit, is everything.
 
 ---
 
