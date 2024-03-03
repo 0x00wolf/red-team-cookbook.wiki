@@ -1,12 +1,11 @@
-# Welcome to the Red Team Cookbook!
-![alt text](https://github.com/0x00wolf/red-team-cookbook/blob/main/imgs/github.jpeg)
+ ![alt text](https://github.com/0x00wolf/red-team-cookbook/blob/main/imgs/github.jpeg)
 <h3>Learning to emulate the programmatic methods high-level adversaries employ to wage cyber-warfare.</h3>
 
 ---
 
 ### whoami:
 
-The Red Team Cookbook blog (RTCBb) represnts my own ongoing efforts to understand how malicious actors do bad things, and other hacky research projects.
+The Red Team Cookbook blog (RTCBb) represents my own ongoing efforts to understand how malicious actors do bad things, and other hacky research projects.
 
 ___
 
