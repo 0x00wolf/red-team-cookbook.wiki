@@ -153,7 +153,7 @@ Memory as it pertains to humans equates to data that has been written to disk fo
 
 But thoughts as they pertain to humans are called memory for computers.
 
-Computers store their thoughts within random access memory (memory). When computers read data from a storage disk into memory, computers are converting memories into a collection of actionable thoughts - a process.
+Computers store their thoughts within random access memory (memory). When computers read program data from a storage disk into memory, computers are converting memories into a collection of actionable thoughts - a process.
 
 On a technical level, a process is a unit of work that is being executed or managed by an operating system. A process consists of the program's code and data, as well as any additional resources for the program to run successfully.
 
