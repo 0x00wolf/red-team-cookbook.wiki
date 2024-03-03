@@ -137,11 +137,11 @@ Github repo: [scanmem](https://github.com/scanmem/scanmem)
 
 #### Human Memory, Natures 
 
-When humans perform a physical process, we are by necessity thinking. We may employ memory, the experience of performing that process previously. But performing an action requires active thought, and cannot be accomplished with memory alone. I.e. The memory of stepping on a brake pedal won't prevent you from rear ending someone stopped in front of you.
+When humans perform a physical process, we are by necessity thinking. We may employ memory, the experience of performing that process previously. But when humans perform an action it requires active thought, and cannot be accomplished by recollection alone. I.e. The memory of stepping on a brake pedal won't prevent you from rear ending someone stopped in front of you.
 
-Computers operate in the same manner. Data stored on the hard disk cannot be used to perform a dynamic action. You cannot execute data stored on disk, in the same manner in which we cannot drive a car with memory alone. We need to physically operate the vehicle, which requires our minds to employ to active thought. 
+Computers operate in the same manner. Data stored on a computers disk storage cannot be used to perform a dynamic action. You cannot execute data stored on disk, in the same manner in which we cannot drive a car with memory alone. We need to physically operate the vehicle, which requires our minds to employ to active thought. 
 
-The way Memory works for humans is equatable to what data written to a disk storage is to a computer. Data that has been written to disk can only be read or overwritten by a computer, remaining static otherwise.
+The way Memory works for humans is equatable to what data written to a disk storage is to a computer. Data that has been written to disk can only be read or overwritten by a computer, remaining static otherwise. Before a computer executes a program, it must read the data for the program written on disk into memory, and only then it can run the program.
 
 ---
 
@@ -151,17 +151,19 @@ What I believe is tricky for people new to low-level computing concepts is that 
 
 Memory as it pertains to humans equates to data that has been written to disk for computers.
 
-But thoughts as they pertain to a human are called memory for a computer.
+But thoughts as they pertain to humans are called memory for computers.
 
-A computer stores its thoughts within random access memory (memory). When a computer reads data from a disk into memory, the computer is converting memories into a collection of actionable thoughts - a process.
+Computers store their thoughts within random access memory (memory). When computers read data from a storage disk into memory, computers are converting memories into a collection of actionable thoughts - a process.
 
-On a technical level, a process is a unit of work that is being executed or managed by the operating system. The process consists of the program's code and data, as well as any additional resources for the program to run successfully.
+On a technical level, a process is a unit of work that is being executed or managed by an operating system. A process consists of the program's code and data, as well as any additional resources for the program to run successfully.
 
 Each process has its own space in the computer's memory, execution state, and system resources, which are allocated to processes by the operating system. Processes allow the computer to multitask, running multiple programs concurrently, managing the execution of each program.
 
+If we can identify where the space in memory allocated to a process we are interested in, we can search that space for values that are of interest to us. If we discover a value of interest, we can use it's address in to change the value to something arbitrary.
+
 ---
 
-**TLDR: If we can locate the space assigned to a process in memory, we can start hunting for values that are of interest to us associated with that process.**
+**TLDR: If we can locate the space assigned to a process in memory, we can start hunting for values that are of interest to us associated with that process, and change them to whatever we want.**
 
 ---
 
