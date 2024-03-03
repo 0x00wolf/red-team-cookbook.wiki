@@ -122,7 +122,7 @@ To install scanmem on Arch Linux:
 sudo pacman -S scanmem
 ```
 
-To learn how to use scanmem in detail check the manual:
+To learn how to use scanmem keep reading, or check out the manual:
 
 ```bash
 man scanmem
