@@ -309,8 +309,7 @@ Just mark down the steps you took using `scanmem` and I will handle the rest.
 1) [Unlimited Rupees in Zelda](#unlimited-rupees-in-zelda)
 2) [Unlimited Bombs & Arrows in Zelda](#unlimited-bombs-and-arrows-in-zelda)
 3) [Super Fast Leveling in Chrono Trigger](#super-fast-levelling-in-chrono-trigger)
-4) [Saving an Address](#saving-an-address)
-5) [Hacking non-numeric HP/MP Bars](#dealing-with-mana-and-life-point-bars)
+4) [Hacking non-numeric HP/MP Bars](#dealing-with-mana-and-life-point-bars)
 
 ---
 
