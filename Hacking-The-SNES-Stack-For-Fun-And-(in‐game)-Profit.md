@@ -28,11 +28,11 @@ In this post, I'm going to show you how to hack SNES games for fun and in-game p
 
 ## Prerequisites
 
-I am using Arch Linux, so the example commands in this post will be Arch Linux specific in some cases. It's the best Linux distribution in my opinion. You should be able to easily find versions of the same software in the package manager for the Linux distribution that you use. If you use Windows or OSX, I suggest that this is a wonderful time to switch to Linux!
+The example commands in this post will be Arch Linux specific in some cases, but you can likely just swap in the `apt` package manage for `pacman`. Arch is the best Linux distribution in my opinion, and I highly suggest you go through the process of installing it, because you end up with a gem and a much greater understanding of Linux. 
 
-Jokes aside, you can install Snes9x on Windows & Mac, and the roms will work on any platform. You can use a tool like Cheat Engine to apply the same principles on Windows. Although, I personally have no experience using it, but you can apply what you'll learn from this post.
+If you are using Windows or OSX, I suggest that this is a wonderful time to switch to Linux!
 
-The only other prerequisite is that you are mildly comfortable working in Bash shell.
+Jokes aside, you can install Snes9x on Windows & Mac, and the roms will work on any platform. You can use a tool like Cheat Engine to apply the same principles on Windows. You can apply what you'll learn from this post to using Cheat Engine, because the theory behind finding values in memory and changing them remains the same.
 
 
 ---
