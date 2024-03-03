@@ -194,7 +194,7 @@ My point isn't that you need to manually calculate probabilities to perform diff
 
 
 
-## Capturing a Thought
+## Finding the Process in Memory
 
 Rewriting the value at an address in a computers memory is a trivial task if you know the address. First, you need to identify the process in memory:
 
@@ -228,6 +228,62 @@ red     	5730  0.0  0.0   9088  2432 pts/0	S+   17:06   0:00 grep --color=auto s
 
 ---
 
+## Writing an Arbitrary Value to an Address in Memory
+In the following example from hacking Shadowrun, I have identified the address containing the value associated with Armitage's hit points. I use scanmem's write command to set a value for the hit points, rather than using the set command, which would change the value for all 3 matches:
+
+```bash
+............ok
+info: we currently have 3 matches.
+3> list
+[ 0] 5f3de259d4c2,  1 +   	97b4c2,  misc, 65, [I8 ]
+[ 1] 5f3de3c12c92,  2 +  	13fec92,  heap, 65, [I8 ]
+[ 2] 5f3de3c13088,  2 +  	13ff088,  heap, 65, [I8 ]
+3> write i8 5f3de259d4c2 80
+```
+
+Provided I don't exit, I can now reuse this write command at an arbitrary point in the future to top up Armitage's hit points.
+
+The syntax is `write` > followed by the variable's type and length in bytes* > then the address in memory > followed by the base-10 value to place in the buffer.
+
+Note you can cause a buffer overrun by inputting a value larger than the buffer you are writing to can contain. Causing a buffer overrun will result in scanmem writing null bytes to the address, setting the value to 0 for the purpose of the game.
+
+*The variables type and length in bytes is the final value contained within [] in the bash code snippet above. I8 means integer 8 bits in length.
+
+
+#### Before writing to the address:
+
+![Write hit points](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/hackshadowrunwritebuff.png)
+
+#### After writing to the address:
+
+![Write hit points 2](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/hackshadowrunwritebuff2.png)
+
+---
+
+
+
+## Saving an Address
+If you have successfully altered a desired value, you can record the address so that you can alter it again. Otherwise you will have to repeat the entire process if you want to edit multiple values at the same time. Alternatively you could run multiple instances of scanmem in different terminals.
+
+---
+
+#### Regarding the longevity of saved addresses:
+- The addresses you discovered will only be valid while Snes9x is left running.
+- If you close & reopen Snes9x, the process will be allotted a new space in the computer's memory.
+- The stored addresses will point to a location in the memory that does not pertain to the current instance of the program.
+
+---
+
+
+## Sharing Hacks
+
+If you have successfully identified a method that can accurately obtain a hard to locate address, please share it with me by opening an issue on this repository. I am planning on adding a SNES hacks recipe to the associated folder in the repo. I will add your hacks as well if you share them!
+
+Just mark down the steps you took using `scanmem` and I will handle the rest.
+
+
+---
+
 #### Time to hack games and chew bubble gum...
 
 
@@ -244,14 +300,6 @@ red     	5730  0.0  0.0   9088  2432 pts/0	S+   17:06   0:00 grep --color=auto s
 ---
 
 
-## Sharing Hacks
-
-If you have successfully identified a method that can accurately obtain a hard to locate address, please share it with me!
-
-Mark down the steps you took, and it should be trivial to repeat the process.
-
-
----
 
 
 ## Example Hacks
@@ -392,54 +440,8 @@ This tells the game that the next time Chrono receives experience to trigger a l
 #### Narrowing it down and finding the correct address:
 ![Chrono Trigger Level Hack 2](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/ct4.png)
 
----
-
-
-## Saving an Address
-If you have successfully altered a desired value, you can record the address so that you can alter it again. Otherwise you will have to repeat the entire process if you want to edit multiple values at the same time. Alternatively you could run multiple instances of scanmem in different terminals.
 
 ---
-
-#### Regarding the longevity of saved addresses:
-- The addresses you discovered will only be valid while Snes9x is left running.
-- If you close & reopen Snes9x, the process will be allotted a new space in the computer's memory.
-- The stored addresses will point to a location in the memory that does not pertain to the current instance of the program.
-
----
-
-#### Demonstrating scanmem's write function
-In the following example from hacking Shadowrun, I have identified the address containing the value associated with Armitage's hit points. I use scanmem's write command to set a value for the hit points, rather than using the set command, which would change the value for all 3 matches:
-
-```bash
-............ok
-info: we currently have 3 matches.
-3> list
-[ 0] 5f3de259d4c2,  1 +   	97b4c2,  misc, 65, [I8 ]
-[ 1] 5f3de3c12c92,  2 +  	13fec92,  heap, 65, [I8 ]
-[ 2] 5f3de3c13088,  2 +  	13ff088,  heap, 65, [I8 ]
-3> write i8 5f3de259d4c2 80
-```
-
-Provided I don't exit, I can now reuse this write command at an arbitrary point in the future to top up Armitage's hit points.
-
-The syntax is `write` > followed by the variable's type and length in bytes* > then the address in memory > followed by the base-10 value to place in the buffer.
-
-Note you can cause a buffer overrun by inputting a value larger than the buffer you are writing to can contain. Causing a buffer overrun will result in scanmem writing null bytes to the address, setting the value to 0 for the purpose of the game.
-
-*The variables type and length in bytes is the final value contained within [] in the bash code snippet above. I8 means integer 8 bits in length.
-
-
-#### Before writing to the address:
-
-![Write hit points](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/hackshadowrunwritebuff.png)
-
-#### After writing to the address:
-
-![Write hit points 2](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/hackshadowrunwritebuff2.png)
-
-
----
-
 
 
 ## Dealing with Mana and Life Point Bars
