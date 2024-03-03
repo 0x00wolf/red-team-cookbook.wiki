@@ -1,12 +1,12 @@
 ![Shadowrun for SNES hacked](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/hackgam.png)
 
-<center><sup>Armitage wants your clothes, boots, and motorcyle. Don't worry, he can pay.</sup></center>
+<center><sup>Armitage wants your clothes, boots, and motorcycle. Don't worry, he can pay.</sup></center>
 
 ---
 
 ## Introduction
 
-In this article, I'm going to show you how to hack SNES games for fun and in-game profit (rupees, nuyen, gold, etc). I will be using a laptop running Arch linux to demonstrate, but you can apply the same concepts to hacking any single player game on any platform.
+In this article, I'm going to show you how to hack SNES games for fun and in-game profit (rupees, nuyen, gold, etc). I will be using a laptop running Arch Linux to demonstrate, but you can apply the same concepts to hacking any single player game on any platform.
 
 ---
 
@@ -42,7 +42,7 @@ The only other prerequisite is that you are mildly comfortable working in Bash s
 
 1) [To hack SNES games you need a SNES](#to-hack-snes-games-you-will-need-a-snes)
 2) [Now you need all of the best SNES games](#now-you-need-all-of-the-best-snes-games)
-3) [My favourite video games in 1997](#links-to-some-of-the-most-popular-snes-roms-on-myrient)
+3) [My favorite video games in 1997](#links-to-some-of-the-most-popular-snes-roms-on-myrient)
 
 
 ---
@@ -50,11 +50,11 @@ The only other prerequisite is that you are mildly comfortable working in Bash s
 
 ### To hack SNES games you will need a SNES:
 
-Unfortunately, the cost of SNES consoles and games is prohibitively (one might say foolishly) high.
+Unfortunately, the cost of SNES consoles and games is foolishly high.
 
 Lets use an open source alternative instead: [Snes9x](https://www.snes9x.com/)
 
-Instal Snes9x on Arch:
+Install Snes9x on Arch:
 
 ```bash
 sudo pacman -S snes9x-gtk
@@ -129,15 +129,13 @@ man scanmem
 
 Github repo: [scanmem](https://github.com/scanmem/scanmem)
 
-Scanmem also has an affiliated GUI based tool, GameConqueror, but I've never used it so I can't speak for its effectiveness.
-
 
 ---
 
 
 ## Thinking About Thoughts
 
-#### Human Memory, Natures HD
+#### Human Memory, Natures SSD
 
 When a human performs a process, they are by necessity thinking. We may employ experience, which is the memory of performing that process previously. However, performing an action requires active thought, and cannot be accomplished through recollection alone.
 
@@ -302,11 +300,11 @@ For example, Link starts with 006 rupees, so I will provide scanmem with 006 as 
 - Congratulations, you have 999 rupees.
 
 #### Identify the value you want to change:
-![Unlimited Rupees in A Link to the Past 1](https://github.com/0x00wolf/red-team-cookbook/tree/main/imgs/zelrupee1.png)
+![Unlimited Rupees in A Link to the Past 1](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/zelrupee1.png)
 #### Search for the identified value with scanmem, then manually update the value in game:
-![Unlimited Rupees in A Link to the Past 2](https://github.com/0x00wolf/red-team-cookbook/tree/main/imgs/zelrupee2.png)
+![Unlimited Rupees in A Link to the Past 2](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/zelrupee2.png)
 #### After narrowing down your matches, test the effect of writing new values to the addresses you have isolated:
-![Unlimited Rupees in A Link to the Past 4](https://github.com/0x00wolf/red-team-cookbook/tree/main/imgs/rupee4.png)
+![Unlimited Rupees in A Link to the Past 4](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/rupee4.png)
 #### 999 Rupees, but a bomb ain't one!
 
 ---
@@ -349,7 +347,7 @@ We will tell `scanmem` to look for a specific value. For further searches, we wi
 15) The same process works for arrows!
 
 #### Steps 8 through 14:
-![Hacking bombs in Zelda](https://github.com/0x00wolf/red-team-cookbook/tree/main/imgs/hackbombs.png)
+![Hacking bombs in Zelda](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/hackbombs.png)
 
 ---
 
@@ -391,9 +389,9 @@ Chrono Trigger has an additional stat that dictates the amount of experience req
 This tells the game that the next time Chrono receives experience to trigger a level up.
 
 #### Searching for values matching 2691:
-![Chrono Trigger Level Hack 1](https://github.com/0x00wolf/red-team-cookbook/tree/main/imgs/ct2.png)
+![Chrono Trigger Level Hack 1](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/ct2.png)
 #### Narrowing it down and finding the correct address:
-![Chrono Trigger Level Hack 2](https://github.com/0x00wolf/red-team-cookbook/tree/main/imgs/ct4.png)
+![Chrono Trigger Level Hack 2](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/ct4.png)
 
 ---
 
@@ -434,11 +432,11 @@ Note you can cause a buffer overrun by inputting a value larger than the buffer 
 
 #### Before writing to the address:
 
-![Write hit points](https://github.com/0x00wolf/red-team-cookbook/tree/main/imgs/hackshadowrunwritebuff.png)
+![Write hit points](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/hackshadowrunwritebuff.png)
 
 #### After writing to the address:
 
-![Write hit points 2](https://github.com/0x00wolf/red-team-cookbook/tree/main/imgs/hackshadowrunwritebuff2.png)
+![Write hit points 2](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/hackshadowrunwritebuff2.png)
 
 
 ---
