@@ -13,32 +13,32 @@ In this post, I'm going to show you how to hack SNES games for fun and in-game p
 ## Index
 
 - 1. Introduction
-    - 1a. [Prerequisites](#prerequisites)
-    - 1b. [Gearing up: A 13 year old's dream in 1993](#gearing-up)
+    - 1) [Prerequisites](#prerequisites)
+    - 2) [Gearing up: A 13 year old's dream in 1993](#gearing-up)
         - a. [You need a SNES](#you-need-a-snes)
-        - b. [You need all of the best games for SNES ](#now-you-need-all-of-the-best-snes-games)
-            - i. [My favorite video games circa 1997](#my-favorite-video-games-circa-1997)
-        - c. [And a tool for scanning and editing a computers memory - scanmem](#scanmem)
+        - b. [You need the best games for SNES](#you-need-the-best-games-for-snes)
+            - a1. [My favorite video games circa 1997](#my-favorite-video-games-circa-1997)
+        - c. [You need scanmem](#scanmem)
 - 2. [Theory](#theory)
-    - 2a. [Thinking about thoughts](#thinking-about-thoughts)
+    - 1) [Thinking about thoughts](#thinking-about-thoughts)
         - a. [Memories and random access memory](#memories-and-random-access-memory)
         - b. [Where the analogy ends](#where-the-analogy-ends)
-    - 2b. [Hacking games with differential analysis](#differential-analysis-as-it-applies-to-hacking-games)
+    - 2) [Hacking games with differential analysis](#differential-analysis-as-it-applies-to-hacking-games)
         - a. [Isolating values that we want to change]
         - b. [From a probabilistic viewpoint]
         - c. [No more math]
             - i. [An example of how larger values are easier to find](#an-example-of-how-larger-values-are-easy-to-find)
 - 3. Process
-    - 3a. [Locating a SNES game in-memory](#locating-a-snes-game-in-memory)
+    - 1) [Locating a SNES game in-memory](#locating-a-snes-game-in-memory)
         - a. [Run Snes9x](#run-snes9x)
         - b. [Locate the process identification number (PID) associated with Snes9x](#locate-Snes9xs-process-identification-number)
         - c. [An example output](#an-example-output)
-    - 3b. [Writing an arbitrary value to an address in memory](#writing an arbitrary value to an address in memory)
+    - 2) [Writing an arbitrary value to an address in memory](#writing an arbitrary value to an address in memory)
         - a. [Before writing to the address](#before-writing-to-the-address)
         - b. [After writing to the address](#after-writing-to-the-address)
-    - 3c. [Saving an address](#saving-an-address)
+    - 3) [Saving an address](#saving-an-address)
         - a. [Regarding the longevity of saved addresses](#regarding-the-longevity-of-saved-addresses)
-    - 3d. Sharing hacks
+    - 4) Sharing hacks
     
     
 
@@ -80,7 +80,7 @@ Jokes aside, you can install Snes9x on Windows & Mac, and the roms will work on 
 ---
 
 
-### You need a SNES:
+### You need a SNES
 
 Unfortunately, the cost of SNES consoles and games is foolishly high.
 
@@ -96,7 +96,7 @@ sudo pacman -S snes9x-gtk
 ---
 
 
-### Now you will need all of the best SNES games:
+### You the best games for SNES
 
 If only there was a safe repository of high quality classic SNES games for free...
 
