@@ -18,10 +18,11 @@ I figured out this hack, at the behest of the 7 year old son of one of my best f
 
 1) Introduction
     - a) [Prerequisites](#prerequisites)
-    - b) [Gearing up: A 13 year old's dream in 1993](#gearing-up)i. [You need a SNES](#you-need-a-snes)
-        - i. [You need the best games for SNES](#you-need-the-best-games-for-snes)
+    - b) [Gearing up: A 13 year old's dream in 1993](#gearing-up)
+        - i. [You need a SNES](#you-need-a-snes)
+        - ii. [You need the best games for SNES](#you-need-the-best-games-for-snes)
             + [My favorite video games circa 1997](#my-favorite-video-games-circa-1997)
-        - ii. [You need scanmem](#scanmem)
+        - iii. [You need scanmem](#scanmem)
 2. [Theory](#theory)
     - a) [Thinking about thoughts](#thinking-about-thoughts)
         - i. [Memories and random access memory](#memories-and-random-access-memory)
