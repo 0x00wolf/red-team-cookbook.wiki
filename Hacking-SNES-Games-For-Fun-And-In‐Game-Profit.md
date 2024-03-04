@@ -169,7 +169,7 @@ Github repo: [scanmem](https://github.com/scanmem/scanmem)
 
 When humans perform a physical process, we are by necessity thinking. We may employ memory, the experience of performing that process previously. But when humans perform an action it requires active thought, and cannot be accomplished by recollection alone. I.e. The memory of stepping on a brake pedal won't prevent you from rear ending someone stopped in front of you.
 
-Computers operate in the same manner. Data that has been written to a computer's storage drive cannot be used to perform a dynamic action. You cannot execute a program from data written to storage, in the same manner in which we cannot drive a car with memory alone. We need to physically operate the vehicle, which requires our minds to employ to active thought. 
+Computers operate in the same manner. Data that has been written to a computer's storage drive cannot be used to perform a dynamic action. You cannot execute a program from data written to storage, in the same manner in which we cannot drive a car with memory alone. We need to physically operate the vehicle, which requires our minds to employ active thought. 
 
 The way Memory works for humans is equatable to data written to a computers storage drive. Data that has been written to a drive can only be read or overwritten by a computer, remaining static otherwise. Before computers execute a program, they must read the program's data from storage into memory, and only then can it run the program.
 
