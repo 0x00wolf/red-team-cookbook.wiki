@@ -28,10 +28,18 @@ In this post, I'm going to show you how to hack SNES games for fun and in-game p
         - b. [From a probabilistic viewpoint]
         - c. [No more math]
             - i. [An example of how larger values are easier to find](#an-example-of-how-larger-values-are-easy-to-find)
-- 3. Practice
+- 3. Process
     - 3a. [Locating a SNES game in-memory](#locating-a-snes-game-in-memory)
         - a. [Run Snes9x](#run-snes9x)
         - b. [Locate the process identification number (PID) associated with Snes9x](#locate-Snes9xs-process-identification-number)
+        - c. [An example output](#an-example-output)
+    - 3b. [Writing an arbitrary value to an address in memory](#writing an arbitrary value to an address in memory)
+        - a. [Before writing to the address](#before-writing-to-the-address)
+        - b. [After writing to the address](#after-writing-to-the-address)
+    - 3c. [Saving an address](#saving-an-address)
+        - a. [Regarding the longevity of saved addresses](#regarding-the-longevity-of-saved-addresses)
+    - 3d. Sharing hacks
+    
     
 
 
@@ -161,9 +169,9 @@ Github repo: [scanmem](https://github.com/scanmem/scanmem)
 
 ---
 
-## Thinking About Thoughts
+## Thinking about thoughts
 
-### Memories and random access memories
+### Memories and random access memory
 
 When humans perform a physical process, we are by necessity thinking. We may employ memory, the experience of performing that process previously. But when humans perform an action it requires active thought, and cannot be accomplished by recollection alone. I.e. The memory of stepping on a brake pedal won't prevent you from rear ending someone stopped in front of you.
 
@@ -221,7 +229,7 @@ My point isn't that you need to manually calculate probabilities to perform diff
 
 ---
 
-# Practice
+# Process
 
 ---
 
@@ -259,7 +267,7 @@ red     	5730  0.0  0.0   9088  2432 pts/0	S+   17:06   0:00 grep --color=auto s
 
 ---
 
-## Writing an Arbitrary Value to an Address in Memory
+## Writing an arbitrary value to an address in Memory
 In the following example from hacking Shadowrun, I have identified the address containing the value associated with Armitage's hit points. I use scanmem's write command to set a value for the hit points, rather than using the set command, which would change the value for all 3 matches:
 
 ```bash
@@ -272,7 +280,7 @@ info: we currently have 3 matches.
 3> write i8 5f3de259d4c2 80
 ```
 
-Provided I don't exit, I can now reuse this write command at an arbitrary point in the future to top up Armitage's hit points.
+Provided I don't exit Snes9x, I can now reuse this write command at an arbitrary point in the future to top up Armitage's hit points.
 
 The syntax is `write` > followed by the variable's type and length in bytes* > then the address in memory > followed by the base-10 value to place in the buffer.
 
@@ -281,11 +289,11 @@ Note you can cause a buffer overrun by inputting a value larger than the buffer 
 *The variables type and length in bytes is the final value contained within [] in the bash code snippet above. I8 means integer 8 bits in length.
 
 
-#### Before writing to the address:
+#### Before writing to the address
 
 ![Write hit points](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/hackshadowrunwritebuff.png)
 
-#### After writing to the address:
+#### After writing to the address
 
 ![Write hit points 2](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/hackshadowrunwritebuff2.png)
 
@@ -293,12 +301,12 @@ Note you can cause a buffer overrun by inputting a value larger than the buffer 
 
 
 
-## Saving an Address
+## Saving an address
 If you have successfully altered a desired value, you can record the address so that you can alter it again. Otherwise you will have to repeat the entire process if you want to edit multiple values at the same time. Alternatively you could run multiple instances of scanmem in different terminals.
 
 ---
 
-#### Regarding the longevity of saved addresses:
+### Regarding the longevity of saved addresses
 - The addresses you discovered will only be valid while Snes9x is left running.
 - If you close & reopen Snes9x, the process will be allotted a new space in the computer's memory.
 - The stored addresses will point to a location in the memory that does not pertain to the current instance of the program.
@@ -306,7 +314,7 @@ If you have successfully altered a desired value, you can record the address so 
 ---
 
 
-## Sharing Hacks
+## Sharing hacks
 
 If you have successfully identified a method that can accurately obtain a hard to locate address, please share it with me by opening an issue on this repository. I am planning on adding a SNES hacks recipe to the associated folder in the repo. I will add your hacks as well if you share them!
 
@@ -315,13 +323,15 @@ Just mark down the steps you took using `scanmem` and I will handle the rest.
 
 ---
 
+# Execution
+
 **Time to hack games and chew bubble gum...**
 
 
 ---
 
 
-## How to Hack Games in Four Steps
+## How to hack games in 4 steps
 1) We identify a value we want to edit.
 2) We identify the location of our program in the computer's memory.
 3) We use differential analysis to locate the value's address in memory.
@@ -333,7 +343,7 @@ Just mark down the steps you took using `scanmem` and I will handle the rest.
 
 
 
-# Example Hacks
+## Example hacks
 
 1) [Unlimited Rupees in Zelda](#unlimited-rupees-in-zelda)
 2) [Unlimited Bombs & Arrows in Zelda](#unlimited-bombs-and-arrows-in-zelda)
@@ -342,7 +352,7 @@ Just mark down the steps you took using `scanmem` and I will handle the rest.
 
 ---
 
-## Unlimited Rupees in Zelda
+### Unlimited Rupees in Zelda
 
 In this example, I'm going to provide a literal value as the parameter that scanmem will use to search for matches.
 
@@ -350,7 +360,7 @@ For example, Link starts with 006 rupees, so I will provide scanmem with 006 as 
 
 **Note:** If you only provide the integer 6, you are telling scanmem to match patterns of bits matching 100. As discussed [previously](#differential-analysis-as-it-applies-to-hacking-games), this will return a significantly greater number of matches than 006.
 
-### Gimme the Loot:
+#### Gimme the Loot:
 1) Run Snes9x and load a game.
 2) Identify an in-game value that you want to change.
 3) Identify the current PID of Snes9x:
@@ -376,18 +386,18 @@ For example, Link starts with 006 rupees, so I will provide scanmem with 006 as 
 	- `write i16 568b984e6444 999`
 - Congratulations, you have 999 rupees.
 
-#### Identify the value you want to change:
+##### Identify the value you want to change:
 ![Unlimited Rupees in A Link to the Past 1](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/zelrupee1.png)
-#### Search for the identified value with scanmem, then manually update the value in game:
+##### Search for the identified value with scanmem, then manually update the value in game:
 ![Unlimited Rupees in A Link to the Past 2](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/zelrupee2.png)
-#### After narrowing down your matches, test the effect of writing new values to the addresses you have isolated:
+##### After narrowing down your matches, test the effect of writing new values to the addresses you have isolated:
 ![Unlimited Rupees in A Link to the Past 4](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/rupee4.png)
 **999 Rupees, but a bomb ain't one!**
 
 ---
 
 
-## Unlimited Bombs and Arrows in Zelda
+### Unlimited Bombs and Arrows in Zelda
 
 Because life is more fun with explosives and projectiles.
 
@@ -398,7 +408,7 @@ We know that in Zelda the maximum number of bombs or arrows a player can have at
 
 We will tell `scanmem` to look for a specific value. For further searches, we will tell `scanmem` to look for values that have depleted by a specific amount since our previous snapshot.
 
-### Getting down to hacking:
+#### Getting down to hacking:
 1) While playing the Legend of Zelda - A Link to the Past (Zelda):
 	- `snes9x-gtk`
 2) You look up Snes9x's PID.
@@ -428,13 +438,13 @@ We will tell `scanmem` to look for a specific value. For further searches, we wi
 
 ---
 
-## Super Fast Leveling in Chrono Trigger
+### Super Fast Leveling in Chrono Trigger
 I would immediately ask: "Why can’t you level immediately?"
 
 To explore the answer, see: [Why I Want to be a Reverse Engineer, and Maybe You Should Too](#why-i-want-to-be-a-reverse-engineer-and-maybe-you-should-too)
 
 
-### Returning to Chrono Trigger:
+#### Returning to Chrono Trigger:
 In Chrono Trigger, raising a character's experience has no effect on their level. This has to do with the programmatic choices that were made when Chrono Trigger was developed.
 
 Chrono Trigger has an additional stat that dictates the amount of experience required to reach the next level. That variable is the target for the hack.
