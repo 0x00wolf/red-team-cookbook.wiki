@@ -33,7 +33,7 @@ I figured out this hack, at the behest of the 7 year old son of one of my best f
 3) [**Process**](#process)
     - a) [**Locating a SNES game in-memory**](#locating-a-snes-game-in-memory)
     - b) [**Writing an arbitrary value to an address in-memory**](#writing-an-arbitrary-value-to-an-address-in-memory)
-    - c) [Hacking the SNES stack for fun and profit](#hacking-the-snes-stack-for-and-profit)
+    - c) [**Hacking the SNES stack for fun and profit**](#hacking-the-snes-stack-for-fun-and-profit)
     - d) [**Saving an address**](#saving-an-address)
     - e) [**Sharing hacks**](#sharing-hacks)
 4) [**Execution**](#execution)
