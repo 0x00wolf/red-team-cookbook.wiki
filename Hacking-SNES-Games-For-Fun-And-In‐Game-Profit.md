@@ -4,13 +4,24 @@
 
 ---
 
-## Introduction
+# Introduction
 
 In this post, I'm going to show you how to hack SNES games for fun and in-game profit (rupees, nuyen, gold, etc). I will be using a laptop running Arch Linux to demonstrate, but you can apply the same concepts to hacking any single player game on any platform.
 
 ---
 
 ## Index
+
+1) Introduction
+    (A) [Prerequisites](#prerequisites)
+    (B) [Gearing up: A 13 year old's dream in 1993](#gearing-up)
+        i. [To hack SNES games you need a SNES](#to-hack-snes-games-you-will-need-a-snes)
+        ii. [Now you will need all of the best games for SNES](#now-you-need-all-of-the-best-snes-games)
+        iii. [My favorite video games in 1997](#links-to-some-of-the-most-popular-snes-roms-on-myrient)
+2) Theory
+    (A) [Thinking About Thoughts](#thinking-about-thoughts)
+        (i) Memory, Natures Solid State Drive
+
 
 1) [Prerequisites](#prerequisites)
 2) [Gearing up: A 13 year old's dream in 1993](#gearing-up)
@@ -65,7 +76,7 @@ sudo pacman -S snes9x-gtk
 ---
 
 
-### Now you need all of the best SNES games:
+### Now you will need all of the best SNES games:
 
 If only there was a safe repository of high quality classic SNES games for free...
 
@@ -79,11 +90,11 @@ The initial motivation for the Myrient project came from the authors shared feel
 
 ---
 
-### Now show your support for the Myriad project by downloading all the SNES game you ever wanted!
+**Now show your support for the Myriad project by downloading all the SNES game you ever wanted!**
 
 ---
 
-#### Links to some of the most popular SNES roms on Myrient:
+### Links to some of the most popular SNES roms on Myrient:
 - [Shadownrun](https://myrient.erista.me/files/No-Intro/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Shadowrun%20%28USA%29.zip)
 - [Zelda - A Link to the Past](https://myrient.erista.me/files/No-Intro/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Legend%20of%20Zelda%2C%20The%20-%20A%20Link%20to%20the%20Past%20%28USA%29.zip)
 - [NBA Jam](https://myrient.erista.me/files/No-Intro/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/NBA%20Jam%20%28USA%29%20%28Rev%201%29.zip)
@@ -107,6 +118,7 @@ The initial motivation for the Myrient project came from the authors shared feel
 - [Mortal Kombat II](https://myrient.erista.me/files/No-Intro/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Mortal%20Kombat%20II%20%28USA%29%20%28Rev%201%29.zip)
 - [Mortal Kombat III](https://myrient.erista.me/files/No-Intro/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Mortal%20Kombat%203%20%28USA%29.zip)
 
+[I can't help myself! I want them all...]()
 
 ---
 
@@ -133,10 +145,13 @@ Github repo: [scanmem](https://github.com/scanmem/scanmem)
 
 ---
 
+# Theory
+
+---
 
 ## Thinking About Thoughts
 
-#### Memory, Natures Solid State Drive
+### Memory, Natures Solid State Drive
 
 When humans perform a physical process, we are by necessity thinking. We may employ memory, the experience of performing that process previously. But when humans perform an action it requires active thought, and cannot be accomplished by recollection alone. I.e. The memory of stepping on a brake pedal won't prevent you from rear ending someone stopped in front of you.
 
@@ -146,7 +161,7 @@ The way Memory works for humans is equatable to data written to a computers stor
 
 ---
 
-#### Two roads diverged in a yellow wood
+### Two roads diverged in a yellow wood
 
 Something I feel that is tricky for people new to low-level computing concepts, is that computers and humans use the same words for opposite meanings within the context of memory and thought. 
 
@@ -170,7 +185,7 @@ Differential analysis is a technique used in computer programming to compare the
 
 ---
 
-#### In the case of video game hacking, we can use differential analysis to isolate values that we want to change.
+### In the case of video game hacking, we can use differential analysis to isolate values that we want to change.
 
 The difficulty of isolating the value in memory is proportional to the length of known values in bits. For example, finding the value 532,128 would be significantly easier than 1.
 
@@ -180,13 +195,13 @@ Finding the integers [5, 3, 2, 1, 2, 8] in order in a program's memory space is 
 
 ---
 
-#### From the standpoint of probability:
+### From the standpoint of probability:
 - The chance of 1 being the value of a random integer (0-9) is 1 / 10.
 - The chance of 542128 appearing in order in a series of 6 random integers is 1 / 10<sup>6</sup> or 1 / 1,000,000.
 
 ---
 
-#### No more math:
+### No more math:
 My point isn't that you need to manually calculate probabilities to perform differential analysis, because you don't need to. My intention is to illustrate the fact that a more complex number is an easier needle to find in a haystack. Its also worth pointing out that values stored in a games buffers are probably not random values, but it provides a framework for us to consider relative complexity.
 
 #### Shadowrun nuyen hack; an example of how larger values are easier to find:
@@ -194,7 +209,9 @@ My point isn't that you need to manually calculate probabilities to perform diff
 
 ---
 
+# Practice
 
+---
 
 ## Finding the Process in Memory
 
@@ -286,7 +303,7 @@ Just mark down the steps you took using `scanmem` and I will handle the rest.
 
 ---
 
-#### Time to hack games and chew bubble gum...
+**Time to hack games and chew bubble gum...**
 
 
 ---
@@ -304,7 +321,7 @@ Just mark down the steps you took using `scanmem` and I will handle the rest.
 
 
 
-## Example Hacks
+# Example Hacks
 
 1) [Unlimited Rupees in Zelda](#unlimited-rupees-in-zelda)
 2) [Unlimited Bombs & Arrows in Zelda](#unlimited-bombs-and-arrows-in-zelda)
@@ -321,7 +338,7 @@ For example, Link starts with 006 rupees, so I will provide scanmem with 006 as 
 
 **Note:** If you only provide the integer 6, you are telling scanmem to match patterns of bits matching 100. As discussed [previously](#differential-analysis-as-it-applies-to-hacking-games), this will return a significantly greater number of matches than 006.
 
-#### Gimme the Loot:
+### Gimme the Loot:
 1) Run Snes9x and load a game.
 2) Identify an in-game value that you want to change.
 3) Identify the current PID of Snes9x:
@@ -353,7 +370,7 @@ For example, Link starts with 006 rupees, so I will provide scanmem with 006 as 
 ![Unlimited Rupees in A Link to the Past 2](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/zelrupee2.png)
 #### After narrowing down your matches, test the effect of writing new values to the addresses you have isolated:
 ![Unlimited Rupees in A Link to the Past 4](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/rupee4.png)
-#### 999 Rupees, but a bomb ain't one!
+**999 Rupees, but a bomb ain't one!**
 
 ---
 
@@ -369,7 +386,7 @@ We know that in Zelda the maximum number of bombs or arrows a player can have at
 
 We will tell `scanmem` to look for a specific value. For further searches, we will tell `scanmem` to look for values that have depleted by a specific amount since our previous snapshot.
 
-#### Getting down to hacking:
+### Getting down to hacking:
 1) While playing the Legend of Zelda - A Link to the Past (Zelda):
 	- `snes9x-gtk`
 2) You look up Snes9x's PID.
@@ -405,13 +422,13 @@ I would immediately ask: "Why can’t you level immediately?"
 To explore the answer, see: [Why I Want to be a Reverse Engineer, and Maybe You Should Too](#why-i-want-to-be-a-reverse-engineer-and-maybe-you-should-too)
 
 
-#### Returning to Chrono Trigger:
+### Returning to Chrono Trigger:
 In Chrono Trigger, raising a character's experience has no effect on their level. This has to do with the programmatic choices that were made when Chrono Trigger was developed.
 
 Chrono Trigger has an additional stat that dictates the amount of experience required to reach the next level. That variable is the target for the hack.
 
 
-#### To Level Super Fast in Chrono Trigger:
+### To Level Super Fast in Chrono Trigger:
 1) Run Snes9x and load the rom:
 	- `snes9x-gtk`
 2) Find Snes9x PID:
@@ -459,7 +476,7 @@ You can then use a spell that you know the mana cost of. You can search for buff
 ---
 
 
-## Why I Want to be a Reverse Engineer and Maybe You Should Too
+# Why I Want to be a Reverse Engineer and Maybe You Should Too
 
 ---
 #### Tricky values:
