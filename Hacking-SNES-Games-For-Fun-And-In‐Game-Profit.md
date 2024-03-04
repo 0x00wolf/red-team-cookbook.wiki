@@ -8,7 +8,7 @@
 
 In this post, I'm going to show you how to hack SNES games for fun and in-game profit (rupees, nuyen, gold, etc). I am using a laptop running Arch Linux to demonstrate, but you can apply the same concepts to hacking any single player game on any platform.
 
-I had no experience with game hacking and was able to figure out how to do this in roughly 20 minutes. I was able to do this after taking courses through an open source learning platform, designed to teach you mastery over low-level computing. More on that later.
+I had no experience with game hacking and was able to figure out how to do this in roughly 20 minutes. I was able to do this after taking courses through an open source learning platform, designed to teach you mastery over low-level computing. See: [Why I want to be a reverse-engineer and maybe you do too](#why-i-want-to-be-a-reverse-engineer-and-maybe-you-do-too)
 
 I figured out this hack, at the behest of the 7 year old son of one of my best friend's. He asked me to show him what hacking was, and I figured I would show him something that he could relate to.
 
