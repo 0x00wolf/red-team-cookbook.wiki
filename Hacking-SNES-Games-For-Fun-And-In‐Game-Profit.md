@@ -296,7 +296,7 @@ Provided I don't exit Snes9x, I can now reuse this write command at an arbitrary
 
 The syntax is `write` > followed by the variable's type and length in bytes > then the address in memory > followed by the base-10 value to place in the buffer.
 
-Note you can cause a buffer overrun by inputting a value larger than the buffer you are writing to can contain. Causing a buffer overrun will result in scanmem writing null bytes to the address, setting the value to 0 for the purpose of the game.
+Note you can cause a buffer overrun by inputting a value larger than the address space you are writing to can contain. Causing a buffer overrun will result in scanmem writing null bytes to the address, setting the value to 0 for the purpose of the game.
 
 ### Before writing to the address
 
