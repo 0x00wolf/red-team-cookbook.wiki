@@ -189,7 +189,7 @@ In general I am oversimplifying, but my intent is to provide enough of a grasp o
 
 ---
 
-**TLDR: If we can locate the space assigned to a process in memory, we can start hunting for values that are of interest to us associated with that process, and change them to whatever we want.**
+**TLDR: If we can locate the space assigned to a program in a computers memory, we can start hunting for values that are of interest to us in that space. If we locate a value, we can change it to whatever we want.**
 
 ---
 
