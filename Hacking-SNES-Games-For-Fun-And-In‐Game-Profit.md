@@ -366,7 +366,7 @@ In this example, I'm going to provide a literal value as the parameter that scan
 
 For example, Link starts with 006 rupees, so I will provide scanmem with 006 as my parameter. At a binary level, this value tells scanmem to look for patterns of bits matching 0000000100.
 
-**Note:** If you only provide the integer 6, you are telling scanmem to match patterns of bits matching 100. As discussed [previously](#hacking-games-with-differential-analysis), this will return a significantly greater number of matches than 006.
+**Note:** If you only provide the integer 6, you are telling scanmem to match patterns of bits matching 110. As discussed [previously](#hacking-games-with-differential-analysis), this will return a significantly greater number of matches than 006.
 
 #### Gimme the Loot:
 1) Run Snes9x and load a game.
