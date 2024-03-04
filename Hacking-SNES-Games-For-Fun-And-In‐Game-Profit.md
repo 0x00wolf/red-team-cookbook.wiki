@@ -21,7 +21,6 @@ I figured out this hack, at the behest of the 7 year old son of one of my best f
     - b) [**Gearing up - A 13 year old's dream in 1993**](#gearing-up)
         - [**You need a SNES**](#you-need-a-snes)
         - [**You need the best games for SNES**](#you-need-the-best-games-for-snes)
-            + [**My favorite video games circa 1997**](#my-favorite-video-games-circa-1997)
         - [**You need scanmem**](#scanmem)
 - 2. [**Theory**](#theory)
     - a) [**Thinking about thoughts**](#thinking-about-thoughts)
