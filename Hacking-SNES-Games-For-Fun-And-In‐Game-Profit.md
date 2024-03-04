@@ -6,7 +6,11 @@
 
 # Introduction
 
-In this post, I'm going to show you how to hack SNES games for fun and in-game profit (rupees, nuyen, gold, etc). I will be using a laptop running Arch Linux to demonstrate, but you can apply the same concepts to hacking any single player game on any platform.
+In this post, I'm going to show you how to hack SNES games for fun and in-game profit (rupees, nuyen, gold, etc). I am using a laptop running Arch Linux to demonstrate, but you can apply the same concepts to hacking any single player game on any platform.
+
+I had no experience with game hacking and was able to figure out how to do this in roughly 20 minutes. I was able to do this after taking courses through an open source learning platform, designed to teach you mastery over low-level computing. More on that later.
+
+I figured out this hack, at the behest of the 7 year old son of one of my best friend's. He asked me to show him what hacking was, and I figured I would show him something that he could relate to.
 
 ---
 
@@ -24,14 +28,14 @@ In this post, I'm going to show you how to hack SNES games for fun and in-game p
         - a. [Memories and random access memory](#memories-and-random-access-memory)
         - b. [Where the analogy ends](#where-the-analogy-ends)
     - 2) [Hacking games with differential analysis](#differential-analysis-as-it-applies-to-hacking-games)
-        - a. [Isolating values that we want to change]
-        - b. [From a probabilistic viewpoint]
-        - c. [No more math]
-            - i. [An example of how larger values are easier to find](#an-example-of-how-larger-values-are-easy-to-find)
+        - a. [Isolating values that we want to change](#isolating-values-that-we-want-to-change)
+        - b. [From a probabilistic viewpoint](#from-a-probabilistic-viewpoint)
+        - c. [No more math](#no-more-math)
+            - i. [An example of how larger values are easier to find](#an-example-of-how-larger-values-are-easier-to-find)
 - 3. Process
     - 1) [Locating a SNES game in-memory](#locating-a-snes-game-in-memory)
         - a. [Run Snes9x](#run-snes9x)
-        - b. [Locate the process identification number (PID) associated with Snes9x](#locate-Snes9xs-process-identification-number)
+        - b. [Locate Snes9x in-memory](#locate-Snes9xs-process-identification-number)
         - c. [An example output](#an-example-output)
     - 2) [Writing an arbitrary value to an address in memory](#writing an arbitrary value to an address in memory)
         - a. [Before writing to the address](#before-writing-to-the-address)
@@ -242,7 +246,7 @@ Rewriting the value at an address in a computers memory is a trivial task if you
 snes9x-gtk
 ```
 
-### Locate Snes9x in memory:
+### Locate Snes9x in-memory:
 
 To locate a running process on Linux we can use `ps`. We can pipe the results of `ps` to `grep` and immediately figure out the Snes9x process identification number (PID).
 
