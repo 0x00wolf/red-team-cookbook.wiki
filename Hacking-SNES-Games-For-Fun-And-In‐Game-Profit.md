@@ -16,10 +16,11 @@ I figured out this hack, at the behest of the 7 year old son of one of my best f
 
 ## Index
 
-1. Introduction
-    a. [Prerequisites](#prerequisites)
-    b. [Gearing up: A 13 year old's dream in 1993](#gearing-up)
-        i. [You need a SNES](#you-need-a-snes)
+1) Introduction
+    a) [Prerequisites](#prerequisites)
+    b) [Gearing up: A 13 year old's dream in 1993](#gearing-up)
+
+i. [You need a SNES](#you-need-a-snes)
         i. [You need the best games for SNES](#you-need-the-best-games-for-snes)
             + [My favorite video games circa 1997](#my-favorite-video-games-circa-1997)
         i. [You need scanmem](#scanmem)
