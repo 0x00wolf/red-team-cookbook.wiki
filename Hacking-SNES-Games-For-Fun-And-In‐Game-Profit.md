@@ -451,10 +451,6 @@ We will tell `scanmem` to look for a specific value. For further searches, we wi
 ## Super Fast Leveling in Chrono Trigger
 I would immediately ask: "Why can’t you level immediately?"
 
-To explore the answer, see: [Why I want to be a reverse-engineer, and maybe You do too](#why-i-want-to-be-a-reverse-engineer-and-maybe-you-do-too)
-
-
-### Returning to Chrono Trigger:
 In Chrono Trigger, raising a character's experience has no effect on their level. This has to do with the programmatic choices that were made when Chrono Trigger was developed.
 
 Chrono Trigger has an additional stat that dictates the amount of experience required to reach the next level. That variable is the target for the hack.
