@@ -435,7 +435,7 @@ We will tell `scanmem` to look for a specific value. For further searches, we wi
 ## Super Fast Leveling in Chrono Trigger
 I would immediately ask: "Why can’t you level immediately?"
 
-To explore the answer, see: [Why I Want to be a Reverse Engineer, and Maybe You Should Too](#why-i-want-to-be-a-reverse-engineer-and-maybe-you-should-too)
+To explore the answer, see: [Why I want to be a reverse-engineer, and maybe You do too](#why-i-want-to-be-a-reverse-engineer-and-maybe-you-do-too)
 
 
 ### Returning to Chrono Trigger:
