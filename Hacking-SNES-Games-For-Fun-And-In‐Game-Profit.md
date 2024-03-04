@@ -19,8 +19,8 @@ In this post, I'm going to show you how to hack SNES games for fun and in-game p
         - b. [You need all of the best games for SNES ](#now-you-need-all-of-the-best-snes-games)
             - i. [My favorite video games circa 1997](#my-favorite-video-games-circa-1997)
         - d. [You need a tool for scanning and editing a computers memory - scanmem](#scanmem)
-- 2. Theory
-    - 2a. [Using how humans think as an analogy to understand how computers handle memory & store data](#thinking-about-thoughts)
+- 2. [Theory](#theory)
+    - 2a. [Thinking about thoughts](#thinking-about-thoughts)
         - a. [Memories and random access memory](#memories-and-random-access-memory)
         - b. [Where the analogy ends](#where-the-analogy-ends)
     - 2b. [Hacking games with differential analysis](#differential-analysis-as-it-applies-to-hacking-games)
@@ -28,8 +28,10 @@ In this post, I'm going to show you how to hack SNES games for fun and in-game p
         - b. [From a probabilistic viewpoint]
         - c. [No more math]
             - i. [An example of how larger values are easier to find](#an-example-of-how-larger-values-are-easy-to-find)
-- 3. Process
-    - 3a. [Locating a SNES game in memory](#locating-the-snes-game-in-memory)
+- 3. Practice
+    - 3a. [Locating a SNES game in-memory](#locating-a-snes-game-in-memory)
+        - a. [Run Snes9x](#run-snes9x)
+        - b. [Locate the process identification number (PID) associated with Snes9x](#locate-Snes9xs-process-identification-number)
     
 
 
@@ -223,7 +225,7 @@ My point isn't that you need to manually calculate probabilities to perform diff
 
 ---
 
-## Finding the Process in Memory
+## Locating a SNES game in-memory
 
 Rewriting the value at an address in a computers memory is a trivial task if you know the address. First, you need to identify the process in memory:
 
