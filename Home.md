@@ -6,11 +6,15 @@ Welcome to the Red Team Cookbook!
 
 ### whoami:
 
+I'm an extremely curious person, who loves the creative problem solving. I am an extremely proactive self-learner, and this blog is a way for me to cement some of the knowledge I ingest on a regular basis by sharing it with others.
+
+### cwd:
+
 The Red Team Cookbook blog (RTCBb) represents my own ongoing efforts to understand how malicious actors do bad things, and other hacky research projects.
 
 ___
 
-# **rtcb | grep intro**
+# **cat intro**
 
 ---
 If you told a science fiction authors in the 1960s that half a century later humankind will have willingly submitted themselves to constant audio and video surveillance, they probably would have told you that we live in a dystopian future. Globally, it has become common practice to have a smart-phone on hand at all times. 
