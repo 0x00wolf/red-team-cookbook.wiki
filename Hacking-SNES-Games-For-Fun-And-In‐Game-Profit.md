@@ -13,13 +13,18 @@ In this post, I'm going to show you how to hack SNES games for fun and in-game p
 ## Index
 
 1) Introduction
+
     (A) [Prerequisites](#prerequisites)
     (B) [Gearing up: A 13 year old's dream in 1993](#gearing-up)
+
         i. [To hack SNES games you need a SNES](#to-hack-snes-games-you-will-need-a-snes)
         ii. [Now you will need all of the best games for SNES](#now-you-need-all-of-the-best-snes-games)
         iii. [My favorite video games in 1997](#links-to-some-of-the-most-popular-snes-roms-on-myrient)
+
 2) Theory
+
     (A) [Thinking About Thoughts](#thinking-about-thoughts)
+
         (i) Memory, Natures Solid State Drive
 
 
