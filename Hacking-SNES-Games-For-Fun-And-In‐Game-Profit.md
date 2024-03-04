@@ -44,6 +44,9 @@ I figured out this hack, at the behest of the 7 year old son of one of my best f
         - [**Dealing with mana and life point bars**](#dealing-with-mana-and-life-point-bars)
 5) [**Why I want to be a reverse-engineer and maybe you should too**](#why-i-want-to-be-a-reverse-engineer-and-you-should-too)
     - [Tricky values](#tricky-values)
+    - [Zelda has multiple values for rupees](#zelda-has-multiple-values-for-rupees)
+    - [Karma](#karma)
+    - [Enter reverse-engineering](#enter-reverse-engineering)
     - [**Should I commit to learning things that are difficult to learn?**](#should-i-commit-to-learning-things-that-are-difficult-to-learn)
     - [**Where do you learn?**](#where-do-you-learn)
 
