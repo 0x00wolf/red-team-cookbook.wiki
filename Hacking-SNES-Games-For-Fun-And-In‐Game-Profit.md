@@ -81,7 +81,7 @@ Jokes aside, you can install Snes9x on Windows & Mac, and the roms will work on 
 
 Unfortunately, the cost of SNES consoles and games is foolishly high.
 
-Lets use an open source alternative instead: [Snes9x](https://www.snes9x.com/)
+Let's use an open source alternative instead: [Snes9x](https://www.snes9x.com/)
 
 Install Snes9x on Arch:
 
