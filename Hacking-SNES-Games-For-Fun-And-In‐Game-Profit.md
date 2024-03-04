@@ -13,19 +13,14 @@ In this post, I'm going to show you how to hack SNES games for fun and in-game p
 ## Index
 
 1) Introduction
-
-    (A) [Prerequisites](#prerequisites)
-    (B) [Gearing up: A 13 year old's dream in 1993](#gearing-up)
-
-        i. [To hack SNES games you need a SNES](#to-hack-snes-games-you-will-need-a-snes)
-        ii. [Now you will need all of the best games for SNES](#now-you-need-all-of-the-best-snes-games)
-        iii. [My favorite video games in 1997](#links-to-some-of-the-most-popular-snes-roms-on-myrient)
-
+- a) [Prerequisites](#prerequisites)
+- b) [Gearing up: A 13 year old's dream in 1993](#gearing-up)
+    - i. [To hack SNES games you need a SNES](#to-hack-snes-games-you-will-need-a-snes)
+    - ii. [Now you will need all of the best games for SNES](#now-you-need-all-of-the-best-snes-games)
+    - iii. [My favorite video games in 1997](#links-to-some-of-the-most-popular-snes-roms-on-myrient)
 2) Theory
-
-    (A) [Thinking About Thoughts](#thinking-about-thoughts)
-
-        (i) Memory, Natures Solid State Drive
+- a) [Thinking About Thoughts](#thinking-about-thoughts)
+    - i. [Memories, RAM, Data, & Thoughts](#memories-ram-data-thoughts
 
 
 1) [Prerequisites](#prerequisites)
@@ -156,7 +151,7 @@ Github repo: [scanmem](https://github.com/scanmem/scanmem)
 
 ## Thinking About Thoughts
 
-### Memory, Natures Solid State Drive
+### Memories, RAM, Data, & Thoughts
 
 When humans perform a physical process, we are by necessity thinking. We may employ memory, the experience of performing that process previously. But when humans perform an action it requires active thought, and cannot be accomplished by recollection alone. I.e. The memory of stepping on a brake pedal won't prevent you from rear ending someone stopped in front of you.
 
