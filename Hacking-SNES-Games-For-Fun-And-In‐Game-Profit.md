@@ -224,7 +224,7 @@ My point isn't that you need to manually calculate probabilities to perform diff
 
 ### Hacking the SNES stack for fun and profit
 
-When hacking SNES games, the space in memory you are scanning contains additional program data for Snes9x to function. Snes9x is running natively on your 64-bit CPU, but it's emulating a game that's built for a 16-bit CPU. That means that the maximum size of any address you will be looking for is going to be 16 bits. When searching for memory spaces you are looking for most likely 8 or 16 bit sized addresses, but no more than 16 bits. I didn't review the SNES hardware registers closely enough to come up with a concrete answer, just enough to get the result I wanted.
+When hacking SNES games, the space in memory you are scanning contains additional program data for Snes9x to function. Snes9x is running natively on your 64-bit CPU, but it's emulating a game that's built for a 16-bit CPU. That means that the maximum size of any address you will be looking for is going to be 8 or 16 bits in size, but no more than 16 bits.
 
 If you are curious, SNES programming is extremely well documented:[Wikipedia](https://en.wikibooks.org/wiki/Super_NES_Programming). You might want to check out the [SNES hardware registers.](https://en.wikibooks.org/wiki/Super_NES_Programming/SNES_Hardware_Registers#:~:text=Scroll%20offset%20registers%20are%20all%2016%20bits%20wide.&text=Registers%20211b%20through%202120%20are%2016%20bits%20wide.)
 
