@@ -33,29 +33,20 @@ I figured out this hack, at the behest of the 7 year old son of one of my best f
         - c. [No more math](#no-more-math)
             - i. [An example of how larger values are easier to find](#an-example-of-how-larger-values-are-easier-to-find)
 - 3. Process
-    - 1) [Locating a SNES game in-memory](#locating-a-snes-game-in-memory)
+    1) [Locating a SNES game in-memory](#locating-a-snes-game-in-memory)
         - a. [Run Snes9x](#run-snes9x)
         - b. [Locate Snes9x in-memory](#locate-Snes9xs-process-identification-number)
         - c. [An example output](#an-example-output)
-    - 2) [Writing an arbitrary value to an address in memory](#writing an arbitrary value to an address in memory)
+    2) [Writing an arbitrary value to an address in memory](#writing an arbitrary value to an address in memory)
         - a. [Before writing to the address](#before-writing-to-the-address)
         - b. [After writing to the address](#after-writing-to-the-address)
-    - 3) [Saving an address](#saving-an-address)
+    3) [Saving an address](#saving-an-address)
         - a. [Regarding the longevity of saved addresses](#regarding-the-longevity-of-saved-addresses)
-    - 4) Sharing hacks
-    
+    4) Sharing hacks
     
 
-
-1) [Prerequisites](#prerequisites)
-2) [Gearing up: A 13 year old's dream in 1993](#gearing-up)
-3) [sudo scanmem](#scanmem)
-4) [Thinking About Thoughts](#thinking-about-thoughts)
-5) [Capturing a Thought - scanmem](#capturing-a-thought)
-6)
 6) [How to Hack Games in 4 Steps](#how-to-hack-games-in-four-steps)
 7) [Example Hacks](#example-hacks)
-8) [Saving an Address](#saving-an-address)
 9) [Why I Want to be a Reverse Engineer and Maybe You Should Too](#why-i-want-to-be-a-reverse-engineer-and-you-should-too)
 
 
