@@ -42,7 +42,7 @@ I figured out this hack, at the behest of the 7 year old son of one of my best f
         - [**Unlimited bombs and arrows in Zelda**](#unlimited-bombs-and-arrows-in-zelda)
         - [**Super fast leveling in Chrono Trigger**](#super-fast-leveling-in-chrono-trigger)
         - [**Dealing with mana and life point bars**](#dealing-with-mana-and-life-point-bars)
-5) [**Why I want to be a reverse-engineer and maybe you should too**](#why-i-want-to-be-a-reverse-engineer-and-you-should-too)
+5) [**Why I want to be a reverse-engineer and maybe you do too**](#why-i-want-to-be-a-reverse-engineer-and-you-do-too)
     - [**Tricky values**](#tricky-values)
     - [**Zelda has multiple values for rupees**](#zelda-has-multiple-values-for-rupees)
     - [**Karma**](#karma)
