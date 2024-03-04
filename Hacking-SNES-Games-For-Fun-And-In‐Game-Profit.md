@@ -20,7 +20,7 @@ In this post, I'm going to show you how to hack SNES games for fun and in-game p
     - iii. [My favorite video games in 1997](#links-to-some-of-the-most-popular-snes-roms-on-myrient)
 2) Theory
 - a) [Thinking About Thoughts](#thinking-about-thoughts)
-    - i. [Memories, RAM, Data, & Thoughts](#memories-ram-data-thoughts)
+    - i. [Memories, RAM, Data, & Thoughts](#memories-ram-data-&-thoughts)
 
 
 1) [Prerequisites](#prerequisites)
