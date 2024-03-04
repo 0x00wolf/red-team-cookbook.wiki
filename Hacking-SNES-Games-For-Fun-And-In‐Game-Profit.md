@@ -18,7 +18,7 @@ In this post, I'm going to show you how to hack SNES games for fun and in-game p
         - a. [You need a SNES](#you-need-a-snes)
         - b. [You need all of the best games for SNES ](#now-you-need-all-of-the-best-snes-games)
             - i. [My favorite video games circa 1997](#my-favorite-video-games-circa-1997)
-        - d. [You need a tool for scanning and editing a computers memory - scanmem](#scanmem)
+        - c. [You need a tool for scanning and editing a computers memory - scanmem](#scanmem)
 - 2. [Theory](#theory)
     - 2a. [Thinking about thoughts](#thinking-about-thoughts)
         - a. [Memories and random access memory](#memories-and-random-access-memory)
