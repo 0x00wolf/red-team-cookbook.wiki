@@ -89,6 +89,7 @@ Install Snes9x on Arch:
 sudo pacman -S snes9x-gtk
 ```
 
+Note that you have to manually assign your controller keys for Snes9x. I use the arrow keys, 'a', 's', 'd', 'f', 'w', and 'e'. 
 
 ---
 
