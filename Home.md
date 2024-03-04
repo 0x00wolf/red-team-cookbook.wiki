@@ -30,6 +30,6 @@ The RTCBb is my attempt to share my research projects. To programmatically emula
 
 # cat POSTS 
 
-- [Logging Global Keystrokes in Linux](https://github.com/0x00wolf/red-team-cookbook/tree/main/Linux-Keyloggers)
+- [Building a Keylogger for Linux in Vanilla Python](https://github.com/0x00wolf/red-team-cookbook/wiki/Building-a-Keylogger-for-Linux-in-Vanilla-Python)
 - [Hacking The SNES Stack For Fun and (in-game) Profit](https://github.com/0x00wolf/red-team-cookbook/wiki/Hacking-SNES-Games-For-Fun-And-In%E2%80%90Game-Profit)
 ___
