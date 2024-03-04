@@ -215,7 +215,7 @@ Finding the integers [5, 3, 2, 1, 2, 8] in order in a program's memory space is 
 - The chance of 1 being the value of a random integer (0-9) is 1 / 10.
 - The chance of 542128 appearing in order in a series of 6 random integers is 1 / 10<sup>6</sup> or 1 / 1,000,000.
 
-My point isn't that you need to manually calculate probabilities to perform differential analysis, because you don't. Considering probability is just a framework for understanding how a values complexity applies to differential analysis.
+My point isn't that you need to manually calculate probabilities to perform differential analysis, because you don't. Considering probability is just a framework for understanding how a values complexity applies to differential analysis. 
 
 
  My intention is to illustrate the fact that a more complex number is an easier needle to find in a haystack. 
