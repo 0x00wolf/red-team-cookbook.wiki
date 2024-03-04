@@ -36,8 +36,6 @@ I figured out this hack, at the behest of the 7 year old son of one of my best f
         - [**Locate Snes9x in-memory**](#locate-Snes9xs-process-identification-number)
         - [**Interpreting output**](#an-example-output)
     - b) [**Writing an arbitrary value to an address in-memory**](#writing-an-arbitrary-value-to-an-address-in-memory)
-        - [**Before writing to the address**](#before-writing-to-the-address)
-        - [**After writing to the address**](#after-writing-to-the-address)
     - c) [**Saving an address**](#saving-an-address)
         - [**Regarding the longevity of saved addresses**](#regarding-the-longevity-of-saved-addresses)
     - d) [**Sharing hacks**](#sharing-hacks)
