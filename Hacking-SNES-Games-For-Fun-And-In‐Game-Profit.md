@@ -453,7 +453,7 @@ I would immediately ask: "Why can’t you level immediately?"
 
 In Chrono Trigger, raising a character's experience has no effect on their level. This has to do with the programmatic choices that were made when Chrono Trigger was developed. Chrono Trigger has an additional stat that dictates the amount of experience required to reach the next level. That variable is the target for the hack.
 
-I'll revisit the logic behind the why later, in [why I want to be a reverse-engineer](#why-i-want-to-be-a-reverse-engineer-and-maybe-you-do-too), but lets hack.
+I'll revisit the logic behind the why later, in [why I want to be a reverse-engineer](#why-i-want-to-be-a-reverse-engineer-and-maybe-you-do-too), but let's hack.
 
 ### To Level Super Fast in Chrono Trigger:
 1) Run Snes9x and load the rom:
