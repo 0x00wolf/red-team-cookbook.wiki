@@ -201,11 +201,11 @@ Differential analysis is a technique used in computer programming to compare the
 
 ### Isolating values that we want to change
 
-The difficulty of isolating the value in memory is proportional to the length of known values in bits. For example, finding the value 532,128 would be significantly easier than 1.
+The difficulty of isolating the value in memory is proportional to the length of your known values binary equivalent. Basically, the more complex of a number you supply, the easier it is to use differential analysis to find your value in the game's memory space. For example, finding the value 532,128 would be significantly easier than 1.
 
 A computer can convey the integer value 1 in a single bit, whereas the number 532,128 requires 20 bits to represent.
 
-Finding the integers [5, 3, 2, 1, 2, 8] in order in a program's memory space is definitely possible, but the odds of finding a single integer, 1, within the program's memory is exponentially greater. Consider that binary is comprised of 1's and 0's, and you are looking for matching patterns 1 bit at a time.  
+Finding the integers [5, 3, 2, 1, 2, 8] in order in a program's memory space is definitely possible, but the odds of finding a single integer, 1, within the program's memory is exponentially greater. 
 
 ---
 
@@ -213,13 +213,12 @@ Finding the integers [5, 3, 2, 1, 2, 8] in order in a program's memory space is 
 - The chance of 1 being the value of a random integer (0-9) is 1 / 10.
 - The chance of 542128 appearing in order in a series of 6 random integers is 1 / 10<sup>6</sup> or 1 / 1,000,000.
 
----
+My point isn't that you need to manually calculate probabilities to perform differential analysis, because you don't. Considering probability is just a framework for understanding how a values complexity applies to differential analysis.
 
-### No more math
-My point isn't that you need to manually calculate probabilities to perform differential analysis, because you don't need to. My intention is to illustrate the fact that a more complex number is an easier needle to find in a haystack. Its also worth pointing out that values stored in a games buffers are probably not random values, but it provides a framework for us to consider relative complexity.
 
+ My intention is to illustrate the fact that a more complex number is an easier needle to find in a haystack. 
 #### An example of how larger values are easier to find
-![Shadowrun for SNES hacked](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/hackgam.png)
+![Shadowrun for SNES hacked](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/hackgam.png) 
 
 ---
 
@@ -259,6 +258,7 @@ red     	5730  0.0  0.0   9088  2432 pts/0	S+   17:06   0:00 grep --color=auto s
 
 **With the PID for snes9x-gtk in-hand, 5703, we are ready to start hunting for values we want to change.**
 
+
 ---
 
 ## Writing an arbitrary value to an address in Memory
@@ -276,11 +276,23 @@ info: we currently have 3 matches.
 
 Provided I don't exit Snes9x, I can now reuse this write command at an arbitrary point in the future to top up Armitage's hit points.
 
-The syntax is `write` > followed by the variable's type and length in bytes* > then the address in memory > followed by the base-10 value to place in the buffer.
+The syntax is `write` > followed by the variable's type and length in bytes > then the address in memory > followed by the base-10 value to place in the buffer.
 
 Note you can cause a buffer overrun by inputting a value larger than the buffer you are writing to can contain. Causing a buffer overrun will result in scanmem writing null bytes to the address, setting the value to 0 for the purpose of the game.
 
-*The variables type and length in bytes is the final value contained within [] in the bash code snippet above. I8 means integer 8 bits in length.
+---
+
+## Hacking the SNES stack for fun and profit
+
+Examining the following sample output from `scanmem`, [I8] represents the type and length in bytes of the value stored at the indicated address. I8 means integer 8 bits in length.
+
+`[ 2] 5f3de3c13088,  2 +  	13ff088,  heap, 65, [I8 ]`
+
+When hacking SNES games, the space in memory you scanning contains additional program data for Snes9x to function, beyond your games operation. Snes9x is running natively on your 64-bit CPU, but it's emulating a game that's built for a 16-bit CPU. That means that the maximum size of any address you will be looking for is going to be 16 bits, and you can use that knowledge to filter out some of Snes9x results. 
+
+If you are curious, SNES programming is extremely well documented:[Wikipedia](https://en.wikibooks.org/wiki/Super_NES_Programming). You might want to check out the [SNES hardware registers.](https://en.wikibooks.org/wiki/Super_NES_Programming/SNES_Hardware_Registers#:~:text=Scroll%20offset%20registers%20are%20all%2016%20bits%20wide.&text=Registers%20211b%20through%202120%20are%2016%20bits%20wide.)
+
+Looking into this I found some interesting technical links, but [also an article about a guy who made a SNES game in 2020...](https://www.gamedeveloper.com/design/making-a-snes-game-in-2020)
 
 
 ### Before writing to the address
@@ -292,7 +304,6 @@ Note you can cause a buffer overrun by inputting a value larger than the buffer 
 ![Write hit points 2](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/hackshadowrunwritebuff2.png)
 
 ---
-
 
 
 ## Saving an address
