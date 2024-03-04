@@ -1,1 +1,1 @@
-Welcome to the red-team-cookbook wiki!
+Welcome to the Red Team Cookbook!
