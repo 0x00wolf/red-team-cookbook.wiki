@@ -492,7 +492,7 @@ You can then use a spell that you know the mana cost of. You can search for buff
 ---
 
 
-# Why I Want to be a Reverse Engineer and Maybe You Should Too
+# Why I want to be a reverse-engineer and maybe you do too
 
 ---
 ## Tricky values
