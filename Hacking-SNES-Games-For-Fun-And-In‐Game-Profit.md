@@ -30,7 +30,6 @@ I figured out this hack, at the behest of the 7 year old son of one of my best f
         - [**Isolating values that we want to change**](#isolating-values-that-we-want-to-change)
         - [**From a probabilistic viewpoint**](#from-a-probabilistic-viewpoint)
         - [**No more math**](#no-more-math)
-            + [**An example of how larger values are easier to find**](#an-example-of-how-larger-values-are-easier-to-find)
 - 3. [**Process**](#process)
     - a) [**Locating a SNES game in-memory**](#locating-a-snes-game-in-memory)
         - [**Run Snes9x**](#run-snes9x)
