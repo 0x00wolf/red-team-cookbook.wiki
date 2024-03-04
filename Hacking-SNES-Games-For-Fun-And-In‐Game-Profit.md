@@ -96,13 +96,11 @@ sudo pacman -S snes9x-gtk
 ---
 
 
-### You the best games for SNES
+### You need the best games for SNES
 
 If only there was a safe repository of high quality classic SNES games for free...
 
 [Myrient](https://myrient.erista.me/files/No-Intro/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/) was created to preserve ad-free and malware-free retro games. Myrient is maintained by a group of dedicated technology archivists who want to preserve retro games as part of our digital heritage.
-
-The initial motivation for the Myrient project came from the authors shared feeling that incredible games were becoming extinct:
 
 > Myrient is a portmanteau of the words "myriad" and "entertainment", referring to the countless amount of video game content that is difficult to access or no longer available legitimately.
 
@@ -238,13 +236,13 @@ My point isn't that you need to manually calculate probabilities to perform diff
 Rewriting the value at an address in a computers memory is a trivial task if you know the address. First, you need to identify the process in memory:
 
 
-#### Run Snes9x:
+### Run Snes9x:
 
 ```bash
 snes9x-gtk
 ```
 
-#### Locate Snes9x's process identification number (PID):
+### Locate Snes9x in memory:
 
 To locate a running process on Linux we can use `ps`. We can pipe the results of `ps` to `grep` and immediately figure out the Snes9x process identification number (PID).
 
@@ -252,7 +250,7 @@ To locate a running process on Linux we can use `ps`. We can pipe the results of
 ps aux | grep snes
 ```
 
-#### An example output:
+### Interpreting the output:
 
 ```bash
 red     	5703 25.8  0.5 1319752 205956 pts/1  SLl+ 17:06   0:00 snes9x-gtk
@@ -289,11 +287,11 @@ Note you can cause a buffer overrun by inputting a value larger than the buffer 
 *The variables type and length in bytes is the final value contained within [] in the bash code snippet above. I8 means integer 8 bits in length.
 
 
-#### Before writing to the address
+### Before writing to the address
 
 ![Write hit points](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/hackshadowrunwritebuff.png)
 
-#### After writing to the address
+### After writing to the address
 
 ![Write hit points 2](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/hackshadowrunwritebuff2.png)
 
@@ -306,7 +304,7 @@ If you have successfully altered a desired value, you can record the address so 
 
 ---
 
-### Regarding the longevity of saved addresses
+## Regarding the longevity of saved addresses
 - The addresses you discovered will only be valid while Snes9x is left running.
 - If you close & reopen Snes9x, the process will be allotted a new space in the computer's memory.
 - The stored addresses will point to a location in the memory that does not pertain to the current instance of the program.
@@ -386,18 +384,18 @@ For example, Link starts with 006 rupees, so I will provide scanmem with 006 as 
 	- `write i16 568b984e6444 999`
 - Congratulations, you have 999 rupees.
 
-##### Identify the value you want to change:
+#### Identify the value you want to change:
 ![Unlimited Rupees in A Link to the Past 1](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/zelrupee1.png)
-##### Search for the identified value with scanmem, then manually update the value in game:
+#### Search for the identified value with scanmem, then manually update the value in game:
 ![Unlimited Rupees in A Link to the Past 2](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/zelrupee2.png)
-##### After narrowing down your matches, test the effect of writing new values to the addresses you have isolated:
+#### After narrowing down your matches, test the effect of writing new values to the addresses you have isolated:
 ![Unlimited Rupees in A Link to the Past 4](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/rupee4.png)
 **999 Rupees, but a bomb ain't one!**
 
 ---
 
 
-### Unlimited Bombs and Arrows in Zelda
+## Unlimited Bombs and Arrows in Zelda
 
 Because life is more fun with explosives and projectiles.
 
@@ -408,7 +406,7 @@ We know that in Zelda the maximum number of bombs or arrows a player can have at
 
 We will tell `scanmem` to look for a specific value. For further searches, we will tell `scanmem` to look for values that have depleted by a specific amount since our previous snapshot.
 
-#### Getting down to hacking:
+### Getting down to hacking:
 1) While playing the Legend of Zelda - A Link to the Past (Zelda):
 	- `snes9x-gtk`
 2) You look up Snes9x's PID.
@@ -438,13 +436,13 @@ We will tell `scanmem` to look for a specific value. For further searches, we wi
 
 ---
 
-### Super Fast Leveling in Chrono Trigger
+## Super Fast Leveling in Chrono Trigger
 I would immediately ask: "Why can’t you level immediately?"
 
 To explore the answer, see: [Why I Want to be a Reverse Engineer, and Maybe You Should Too](#why-i-want-to-be-a-reverse-engineer-and-maybe-you-should-too)
 
 
-#### Returning to Chrono Trigger:
+### Returning to Chrono Trigger:
 In Chrono Trigger, raising a character's experience has no effect on their level. This has to do with the programmatic choices that were made when Chrono Trigger was developed.
 
 Chrono Trigger has an additional stat that dictates the amount of experience required to reach the next level. That variable is the target for the hack.
@@ -501,7 +499,7 @@ You can then use a spell that you know the mana cost of. You can search for buff
 # Why I Want to be a Reverse Engineer and Maybe You Should Too
 
 ---
-#### Tricky values:
+## Tricky values:
 
 In most cases, the technique of searching for a specific value and changing it will have the desired effect, but sometimes the effects may be surprising even if we have changed the desired value in-game.
 
@@ -513,7 +511,7 @@ This goes beyond low numbers that are difficult to locate without knowing the le
 
 ---
 
-#### Zelda's has multiple addresses for rupees
+## Zelda's has multiple addresses for rupees
 
 Zelda has at least two addresses that pertain to the number of rupees displayed on screen.
 
@@ -523,7 +521,7 @@ Both numbers change what is displayed on screen, but only one contains logic tha
 
 ---
 
-#### Karma
+## Karma
 
 I have personally struggled with editing Shadowrun's Karma value.
 
@@ -537,7 +535,7 @@ It's possible that the times I have discovered a single match, it's a random var
 
 ---
 
-#### Enter reverse-engineering
+## Enter reverse-engineering
 
 To truly understand these nuances requires a deep dive into the software's underlying mechanics and structure. Walking through a program in memory and being able to reconstruct its operation is what reverse engineers and low-level computing experts do.
 
@@ -547,7 +545,7 @@ I'm still a rookie, but I won't be forever. Persistence in life, like a rootkit,
 
 ---
 
-#### Should I commit to learning things that are difficult to learn?
+## Should I commit to learning things that are difficult to learn?
 If you connect passionately with the following points, the answer is likely yes:
 1) The world is full of fascinating problems waiting to be solved.
 2) No problem should ever have to be solved twice.
@@ -559,7 +557,7 @@ According to Eric S. Raymonds, one of the originators of the open source softwar
 
 ---
 
-#### Where do you learn?
+## Where do you learn?
 
 If you are interested in learning how to walk through stack frames, reverse engineer malware, and discover zero-day exploits, I highly recommend that you look into [Open Security Training](https://p.ost2.fyi).
 
