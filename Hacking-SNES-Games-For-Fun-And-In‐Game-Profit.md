@@ -293,18 +293,19 @@ Note you can cause a buffer overrun by inputting a value larger than the buffer 
 
 ## Hacking the SNES stack for fun and profit
 
+When hacking SNES games, the space in memory you are scanning contains additional program data for Snes9x to function. Snes9x is running natively on your 64-bit CPU, but it's emulating a game that's built for a 16-bit CPU. That means that the maximum size of any address you will be looking for is going to be 16 bits. 
+
 Reexamining the sample output from the previous example:
 
 `[ 2] 5f3de3c13088,  2 +  	13ff088,  heap, 65, [I8 ]`
 
-In the example, [I8] represents the type and length in bytes of the value stored at the indicated address. I8 means an integer 8 bits in length.
-
-When hacking SNES games, the space in memory you scanning contains additional program data for Snes9x to function, beyond your games operation. Snes9x is running natively on your 64-bit CPU, but it's emulating a game that's built for a 16-bit CPU. That means that the maximum size of any address you will be looking for is going to be 16 bits. When hacking SNES games you are only looking for 8 or 16 bit address spaces (I think).
+In the example, [I8] represents the type and length in bytes of the value stored at the indicated address. I8 means an integer 8 bits in length. 
 
 If you are curious, SNES programming is extremely well documented:[Wikipedia](https://en.wikibooks.org/wiki/Super_NES_Programming). You might want to check out the [SNES hardware registers.](https://en.wikibooks.org/wiki/Super_NES_Programming/SNES_Hardware_Registers#:~:text=Scroll%20offset%20registers%20are%20all%2016%20bits%20wide.&text=Registers%20211b%20through%202120%20are%2016%20bits%20wide.)
 
 Looking into this I found some interesting technical links, but [also an article about a guy who made a SNES game in 2020...](https://www.gamedeveloper.com/design/making-a-snes-game-in-2020)
 
+TLDR: I'm going to go ahead and say that when hacking SNES games we are only looking for 8 or 16 bit address spaces.
 
 ---
 
