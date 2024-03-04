@@ -118,7 +118,7 @@ The initial motivation for the Myrient project came from the authors shared feel
 - [Mortal Kombat II](https://myrient.erista.me/files/No-Intro/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Mortal%20Kombat%20II%20%28USA%29%20%28Rev%201%29.zip)
 - [Mortal Kombat III](https://myrient.erista.me/files/No-Intro/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Mortal%20Kombat%203%20%28USA%29.zip)
 
-[I can't help myself! I want them all...](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/canthelpmyself.png)
+![I can't help myself! I want them all...](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/canthelpmyself.png)
 
 ---
 
