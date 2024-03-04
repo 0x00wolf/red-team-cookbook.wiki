@@ -12,15 +12,25 @@ In this post, I'm going to show you how to hack SNES games for fun and in-game p
 
 ## Index
 
-1) Introduction
-- a) [Prerequisites](#prerequisites)
-- b) [Gearing up: A 13 year old's dream in 1993](#gearing-up)
-    - i. [To hack SNES games you need a SNES](#to-hack-snes-games-you-will-need-a-snes)
-    - ii. [Now you will need all of the best games for SNES](#now-you-need-all-of-the-best-snes-games)
-    - iii. [My favorite video games in 1997](#links-to-some-of-the-most-popular-snes-roms-on-myrient)
-2) Theory
-- a) [Thinking About Thoughts](#thinking-about-thoughts)
-    - i. [Memories, RAM, Data, & Thoughts](#memories-ram-data-&-thoughts)
+- 1. Introduction
+    - 1a. [Prerequisites](#prerequisites)
+    - 1b. [Gearing up: A 13 year old's dream in 1993](#gearing-up)
+        - a. [You need a SNES](#you-need-a-snes)
+        - b. [You need all of the best games for SNES ](#now-you-need-all-of-the-best-snes-games)
+            - i. [My favorite video games circa 1997](#my-favorite-video-games-circa-1997)
+        - d. [You need a tool for scanning and editing a computers memory - scanmem](#scanmem)
+- 2. Theory
+    - 2a. [Using how humans think as an analogy to understand how computers handle memory & store data](#thinking-about-thoughts)
+        - a. [Memories and random access memory](#memories-and-random-access-memory)
+        - b. [Where the analogy ends](#where-the-analogy-ends)
+    - 2b. [Hacking games with differential analysis](#differential-analysis-as-it-applies-to-hacking-games)
+        - a. [Isolating values that we want to change]
+        - b. [From a probabilistic viewpoint]
+        - c. [No more math]
+            - i. [An example of how larger values are easier to find](#an-example-of-how-larger-values-are-easy-to-find)
+- 3. Process
+    - 3a. [Locating a SNES game in memory](#locating-the-snes-game-in-memory)
+    
 
 
 1) [Prerequisites](#prerequisites)
@@ -28,7 +38,7 @@ In this post, I'm going to show you how to hack SNES games for fun and in-game p
 3) [sudo scanmem](#scanmem)
 4) [Thinking About Thoughts](#thinking-about-thoughts)
 5) [Capturing a Thought - scanmem](#capturing-a-thought)
-6) [Differential Analysis as it Applies to Hacking Games](#differential-analysis-as-it-applies-to-hacking-games)
+6)
 6) [How to Hack Games in 4 Steps](#how-to-hack-games-in-four-steps)
 7) [Example Hacks](#example-hacks)
 8) [Saving an Address](#saving-an-address)
@@ -60,7 +70,7 @@ Jokes aside, you can install Snes9x on Windows & Mac, and the roms will work on 
 ---
 
 
-### To hack SNES games you will need a SNES:
+### You need a SNES:
 
 Unfortunately, the cost of SNES consoles and games is foolishly high.
 
@@ -94,7 +104,7 @@ The initial motivation for the Myrient project came from the authors shared feel
 
 ---
 
-### Links to some of the most popular SNES roms on Myrient:
+#### My favorite video games circa 1997
 - [Shadownrun](https://myrient.erista.me/files/No-Intro/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Shadowrun%20%28USA%29.zip)
 - [Zelda - A Link to the Past](https://myrient.erista.me/files/No-Intro/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Legend%20of%20Zelda%2C%20The%20-%20A%20Link%20to%20the%20Past%20%28USA%29.zip)
 - [NBA Jam](https://myrient.erista.me/files/No-Intro/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/NBA%20Jam%20%28USA%29%20%28Rev%201%29.zip)
@@ -151,7 +161,7 @@ Github repo: [scanmem](https://github.com/scanmem/scanmem)
 
 ## Thinking About Thoughts
 
-### Memories, RAM, Data, & Thoughts
+### Memories and random access memories
 
 When humans perform a physical process, we are by necessity thinking. We may employ memory, the experience of performing that process previously. But when humans perform an action it requires active thought, and cannot be accomplished by recollection alone. I.e. The memory of stepping on a brake pedal won't prevent you from rear ending someone stopped in front of you.
 
@@ -161,7 +171,7 @@ The way Memory works for humans is equatable to data written to a computers stor
 
 ---
 
-### Two roads diverged in a yellow wood
+### Where the analogy ends
 
 Something I feel that is tricky for people new to low-level computing concepts, is that computers and humans use the same words for opposite meanings within the context of memory and thought. 
 
@@ -179,13 +189,13 @@ In general I am oversimplifying, but my intent is to provide enough of a grasp o
 
 ---
 
-## Differential Analysis as it Applies to Hacking Games
+## Hacking games with differential analysis
 
 Differential analysis is a technique used in computer programming to compare the differences between memory snapshots taken at different points in time. This technique is commonly employed in debugging and forensic analysis to locate specific values stored in memory that are associated with a particular PID.
 
 ---
 
-### In the case of video game hacking, we can use differential analysis to isolate values that we want to change.
+### Isolating values that we want to change
 
 The difficulty of isolating the value in memory is proportional to the length of known values in bits. For example, finding the value 532,128 would be significantly easier than 1.
 
@@ -195,16 +205,16 @@ Finding the integers [5, 3, 2, 1, 2, 8] in order in a program's memory space is 
 
 ---
 
-### From the standpoint of probability:
+### From a probabilistic viewpoint
 - The chance of 1 being the value of a random integer (0-9) is 1 / 10.
 - The chance of 542128 appearing in order in a series of 6 random integers is 1 / 10<sup>6</sup> or 1 / 1,000,000.
 
 ---
 
-### No more math:
+### No more math
 My point isn't that you need to manually calculate probabilities to perform differential analysis, because you don't need to. My intention is to illustrate the fact that a more complex number is an easier needle to find in a haystack. Its also worth pointing out that values stored in a games buffers are probably not random values, but it provides a framework for us to consider relative complexity.
 
-#### Shadowrun nuyen hack; an example of how larger values are easier to find:
+#### An example of how larger values are easier to find
 ![Shadowrun for SNES hacked](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/hackgam.png)
 
 ---
