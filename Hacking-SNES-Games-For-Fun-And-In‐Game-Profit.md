@@ -495,7 +495,7 @@ You can then use a spell that you know the mana cost of. You can search for buff
 # Why I Want to be a Reverse Engineer and Maybe You Should Too
 
 ---
-## Tricky values:
+## Tricky values
 
 In most cases, the technique of searching for a specific value and changing it will have the desired effect, but sometimes the effects may be surprising even if we have changed the desired value in-game.
 
@@ -507,7 +507,7 @@ This goes beyond low numbers that are difficult to locate without knowing the le
 
 ---
 
-## Zelda's has multiple addresses for rupees
+## Zelda has multiple addresses for rupees
 
 Zelda has at least two addresses that pertain to the number of rupees displayed on screen.
 
