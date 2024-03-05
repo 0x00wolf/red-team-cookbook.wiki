@@ -312,6 +312,8 @@ Note you can cause a buffer overrun by inputting a value larger than the address
 ## Saving an address
 If you have successfully altered a desired value, you can record the address so that you can alter it again. Otherwise you will have to repeat the entire process if you want to edit multiple values at the same time. Alternatively you could run multiple instances of scanmem in different terminals.
 
+#### Example of running multiple instances of scanmem in Zelda. Hacked rupees, mp, bombs and arrows:
+![Zelda A Link to the Past hacked up and down](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/zeldaallhacks.png)
 ---
 
 ## Regarding the longevity of saved addresses
