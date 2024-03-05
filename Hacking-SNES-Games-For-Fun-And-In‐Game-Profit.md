@@ -497,6 +497,29 @@ For example, in Zelda, Link's magic bar is a fixed value between 0 and 128. The 
 
 You can then use a spell that you know the mana cost of. You can search for buffers that contain values between 0 and 128, of the mana cost to search for numbers that have depleted by that amount, and quickly find what you are looking for.
 
+### The hack:
+
+1) Run Snes9x and load the rom:
+	- `snes9x-gtk`
+2) Find Snes9x PID:
+	- `ps aux | grep snes`
+3) Run scanmem as root:
+	- `sudo scanmem`
+4) Point scanmem towards Chrono Trigger's PID (example PID: 42586):
+	- `pid 42586`
+5) Hack your rupees so you have 999 rupees. Go to a shop where you can get a blue potion to fully refill your mana meter.
+6) Tell scanmem to match values associated with 0. Note: There will be a lot of matches. I got: `157299429 matches`
+        - `0`
+7) Drink the blue potion to fully refill your mana meter in game.
+8) Return to `scanmem` and search for matches that have increased by 128. I got: `144 matches`.
+        - `128` or `+ 128`
+9) Use a magic spell you know the value of. I have not received the in game item in that halves mana costs. I select to use the magic lantern, which costs 4 mana to use at full. Refer to mana costs [here.](https://wiki.zeldalegends.net/index.php?title=1/2_Magic)
+10) Return to `scanmem` and search for values that have reduced by 4 since the last snapshot. I got: `1 match`
+        - `- 4`
+11) Now you have unlimited mana forever!
+        - `set 128` or `write i8 {ADDRESS} 128`
+
+![Hacking the magic meter in Zelda - A Link to the Past](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/zeldamana.png)
 
 ---
 
