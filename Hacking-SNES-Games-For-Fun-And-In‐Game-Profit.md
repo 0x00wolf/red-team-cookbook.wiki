@@ -499,7 +499,9 @@ For example, in Zelda, Link's magic bar is a fixed value between 0 and 128. The 
 
 You can then use a spell that you know the mana cost of. You can search for buffers that contain values between 0 and 128, of the mana cost to search for numbers that have depleted by that amount, and quickly find what you are looking for.
 
-### The hack:
+In Zelda, each heart represents 8 hit points. You can figure out the current value by multiplying your current full hearts by 8. If you have half of a heart, it's worth 4 hit points. For detailed information on damage values in Zelda, go [here.](https://gamefaqs.gamespot.com/snes/588436-the-legend-of-zelda-a-link-to-the-past/faqs/39556)
+
+### Zelda MP Bar:
 
 1) Run Snes9x and load the rom:
     - `snes9x-gtk`
@@ -523,6 +525,31 @@ You can then use a spell that you know the mana cost of. You can search for buff
 
 #### Zelda's mana bar hacked with the above steps:
 ![Hacking the magic meter in Zelda - A Link to the Past](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/zeldamana.png)
+
+### Zelda HP hearts
+
+1) Run Snes9x and load the rom:
+    - `snes9x-gtk`
+2) Find Snes9x PID:
+    - `ps aux | grep snes`
+3) Run scanmem as root, passing Snes9x's PID as an argument:
+    - `sudo scanmem -p 1532`
+4) Multiple the number of HP hearts you have by 8 (half hearts = 4 HP).
+5) Return to scanmem and search for that value. I have 3 full hearts of HP, with 5 hearts in total.
+    - `24`
+6) Return to Zelda and take some damage. My HP hearts are reduced by 1/2 heart. I am left with 2 1/2 hearts. 
+7) Return to `scanmem`. I get: `2 matches`
+    - `20` or `- 4`
+8) I set the value at both addresses to the max my HP hearts can currently hold, 40. 
+    - `set 40`
+9) I return to game, see below.
+
+#### With 3 HP hearts, I scan for addresses containing the integer base-10 24 (0x18 in hex, or 11000 in binary).
+![Hacking Zelda - A Link to the Past HP hearts 1](https://github.com/0x00wolf/red-team-cookbook/blob/main/imgs/hearts1.png)
+#### I take half an HP heart's worth of damage, I search for addresses containing the base-10 value 20 (0x14, or 10100). 
+![Hacking Zelda - A Link to the Past HP hearts 2](https://github.com/0x00wolf/red-team-cookbook/blob/main/imgs/hearts2.png)
+#### I slap in the value for my max HP (5 hearts x 8 hp = 40).
+![Hacking Zelda - A Link to the Past HP hearts 3](https://github.com/0x00wolf/red-team-cookbook/blob/main/imgs/hearts3.png) 
 
 ---
 
