@@ -519,6 +519,7 @@ You can then use a spell that you know the mana cost of. You can search for buff
 11) Now you have unlimited mana forever!
     - `set 128` or `write i8 {ADDRESS} 128`
 
+#### Zelda's mana bar hacked with the above steps:
 ![Hacking the magic meter in Zelda - A Link to the Past](https://raw.githubusercontent.com/0x00wolf/red-team-cookbook/main/imgs/zeldamana.png)
 
 ---
