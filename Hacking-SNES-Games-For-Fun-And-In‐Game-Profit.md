@@ -228,7 +228,7 @@ When hacking SNES games, the space in memory you are scanning contains additiona
 
 I only did some cursory research into SNES hardware. 20 minutes isn't much time to do thorough research, hack Shadowrun, and continue playing after a massively upgrading Armitage with bioware. 
 
-If you are curious, SNES programming is extremely well documented:[Wikipedia](https://en.wikibooks.org/wiki/Super_NES_Programming). You might want to check out the [SNES hardware registers.](https://en.wikibooks.org/wiki/Super_NES_Programming/SNES_Hardware_Registers#:~:text=Scroll%20offset%20registers%20are%20all%2016%20bits%20wide.&text=Registers%20211b%20through%202120%20are%2016%20bits%20wide.)
+If you are curious, SNES programming is extremely well documented: [Wikipedia](https://en.wikibooks.org/wiki/Super_NES_Programming). You might want to check out the [SNES hardware registers.](https://en.wikibooks.org/wiki/Super_NES_Programming/SNES_Hardware_Registers#:~:text=Scroll%20offset%20registers%20are%20all%2016%20bits%20wide.&text=Registers%20211b%20through%202120%20are%2016%20bits%20wide.)
 
 Looking into this I found some interesting technical links, but [also an article about a guy who made a SNES game in 2020...](https://www.gamedeveloper.com/design/making-a-snes-game-in-2020)
 
@@ -493,7 +493,7 @@ SNES is full of games that have bars representing a player's health or magic poi
 
 It adds a level of difficulty if you do not have a fixed value to begin your search, but it doesn't add that many additional steps if you can locate some auxiliary information.
 
-For example, in Zelda, Link's magic bar is a fixed value between 0 and 128. The mana cost of various magical actions taken by Link is well documented online. You can tell scanmem to match buffers containing values between 0 and 128.
+For example, in Zelda, Link's magic bar is a fixed value between 0 and 128. The mana cost of various magical actions taken by Link is [well documented online](https://wiki.zeldalegends.net/index.php?title=1/2_Magic). You can tell scanmem to match buffers containing values between 0 and 128.
 
 You can then use a spell that you know the mana cost of. You can search for buffers that contain values between 0 and 128, of the mana cost to search for numbers that have depleted by that amount, and quickly find what you are looking for.
 
