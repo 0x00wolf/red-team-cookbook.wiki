@@ -501,8 +501,6 @@ You can then use a spell that you know the mana cost of. You can search for buff
 
 In Zelda, each heart represents 8 hit points. You can figure out the current value by multiplying your current full hearts by 8. If you have half of a heart, it's worth 4 hit points. For detailed information on damage values in Zelda, go [here.](https://gamefaqs.gamespot.com/snes/588436-the-legend-of-zelda-a-link-to-the-past/faqs/39556)
 
-I also discovered you can override the game's max of 24 hearts, by setting values for Link's HP that are higher than normal. I have over 30 hearts in my save game.
-
 ### Zelda MP Bar:
 
 1) Run Snes9x and load the rom:
